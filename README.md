@@ -28,10 +28,59 @@ source .env && uv run <script.py>
 source .env && uv run explore_smartsheet.py
 ```
 
+## Data Ingestion
+
+### Discover Available Sheets
+
+List all closeout sheets accessible via the API:
+
+```bash
+source .env && uv run scripts/discover.py
+```
+
+### Pull Single Instrument/Run
+
+```bash
+source .env && uv run scripts/pull.py --instrument XCS --run 24
+```
+
+### Pull Specific Sheet by ID
+
+```bash
+source .env && uv run scripts/pull.py --sheet-id 2712688358543236
+```
+
+### Pull All Closeout Data
+
+Pull all 387 closeout sheets (takes a while):
+
+```bash
+source .env && bash scripts/pull_all.sh
+```
+
+### Force Re-pull (Ignore Cache)
+
+```bash
+source .env && uv run scripts/pull.py --full-refresh
+```
+
+### Verify Data
+
+```bash
+sqlite3 data/closeout_notes.db "SELECT * FROM v_sync_summary"
+sqlite3 data/closeout_notes.db "SELECT experiment_id, spokesperson, instrument FROM sheets LIMIT 10"
+```
+
 ## Files
 
 | File | Description |
 |------|-------------|
 | `explore_smartsheet.py` | List sheets and explore closeout data |
+| `scripts/discover.py` | Discover all closeout sheets |
+| `scripts/pull.py` | Pull data into SQLite database |
+| `scripts/pull_all.sh` | Pull all closeout sheets |
+| `schema.sql` | SQLite database schema |
+| `data/closeout_notes.db` | SQLite database (created by pull) |
+| `data/attachments/` | Downloaded attachments |
 | `.env` | Environment variables (not in git) |
 | `requirements.txt` | Python dependencies |

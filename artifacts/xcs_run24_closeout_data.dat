@@ -1,0 +1,1145 @@
+================================================================================
+XCS Run 24 Experiment Closeout Notes - Curated Data Extract
+================================================================================
+Source: data/closeout_notes.db
+Extracted: $(date)
+================================================================================
+
+=== SECTION 1: EXPERIMENTS AND POCs ===
+
+experiment_id|spokesperson
+1008184|Dean
+1008191|Bucksbaum
+1008236|Yong
+1008275|Powers-Riggs
+1008276|Cryan
+1008306|Cheng
+1008339|Jahnke
+1008362|Ofori-Okai
+1008365|Chen
+1008367|Castellano
+1008369|Gaffney
+1008376|Schmitt
+1008445|Cordones
+1008449|Xavier
+1008454|Rocca
+1008455|Ros
+1008458|Marangos
+1008469|Cao
+1008480|Seo
+1008487|Orville
+1008500|Guehr
+1008519|Mitrano
+1008522|Bradforth
+1008534|Dauskardt
+1008539|Galtier
+1008543|Coslovich
+1008543|Coslovich
+1008543|Coslovich
+1008548|Natan
+1008556|Ihme
+1008595|Lindenberg
+1008603|Hartley
+1008615|Alonso-Mori
+1008616|Zhang
+1008628|Kushel
+1008643|Follmer
+1008647|Kern
+1008652|Gopalan
+1008672|Picon
+1008879|Gee
+1008901|Hansson
+1008942|Dehe
+1008951|Driver
+1008953|Tiwari
+1008954|Aquila
+1008961|Czapla
+1008964|Lee
+1008968|Galtier
+1009017|Gate
+1010804|Yano
+1010805|Follmer
+1011629|Sawada
+1011686|Weber
+1011855|Cadranel
+1012048|Simon
+1012049|Centurion
+1012095|Gericke
+1012110|Lane
+1012124|Oberthuer
+1012141|Lee
+1012159|Wolf
+1012169|Martin
+1012203|Dean
+1012212|Reid
+1012310|Centurion
+1012318|Khalil
+1012343|Poullain
+1012351|Descamps
+1012354|van Thor
+1012358|Worner
+1012359|Young
+1012372|Chen
+1012375|Nibbering
+1012390|Cao
+1012467|Ragsdale
+1012471|Slaughter
+1012473|Pandolfi
+1012517|Teitelbaum
+1012581|Aquila
+1012598|Gaffney
+1012602|Gopalan
+1012611|Ornelas-Skarin
+1012616|Gee
+1012622|Mo
+1012624|Bhowmick
+1012627|Follmer
+1012641|Rittle
+1012651|van Kuiken
+1012656|Smith
+1012690|Bowman
+1012692|Cryan
+1012693|Koutmos
+1012695|Yano
+1012696|McGuire
+1012707|Kern
+1012714|Corea-Baena
+1013312|Khalil
+1013377|Khaghani
+1013389|Gee
+1013391|Gee
+1013393|Gee
+1013411|Chollet
+1013414|Chollet
+1013422|Galtier
+1013423|Galtier
+1013424|Galtier
+1013434|Batyuk
+1013436|Sun
+1013445|Gee
+1013448|Heimann
+1013457|Kunnus
+1013471|Liang
+1013473|Liang
+1013474|Cryan
+1013475|Cryan
+1013476|Cryan
+1013477|Cryan
+1013478|Cryan
+1013482|Dakovski
+1014041|Yano
+1016208|Bradforth
+1016213|Mitrano
+1018646|Rudenko
+
+=== SECTION 2: TECHNICAL ISSUES (substantive comments only) ===
+
+experiment_id|spokesperson|topic|comment
+1008184|Dean|Controls Issues|Mpod needed to be restarted, XGMD vacuum PLC
+1008184|Dean|DAQ Issues|wave8s and HR_mono_encoder failing the DAQ
+1008184|Dean|Downtimes,causes and fixes for future|Machine trips, XGMD, IT, and DAQ issues caused a lot of downtimes
+1008184|Dean|Lessons learned|Don't upgrade S3DF during a run.
+1008184|Dean|Reliability|Beam drops and fluctuations frequently due to construction
+1008184|Dean|Review specific issues posted to instrument elog|Discussed above
+1008184|Dean|Sample Delivery Issues|The cryostat exhaust had too much condensation and created water dripping
+1008184|Dean|Scripting Issues|smalldata stopped production due to IT issues
+1008184|Dean|Where were the biggest inneficiencies?|Beam trips
+1008184|Dean|Where were the biggest issues?|IT (S3DF)
+1008191|Bucksbaum|DAQ Issues|A few crashes during scan but it was mostly ok
+1008191|Bucksbaum|Downtimes,causes and fixes for future|FEL down time due to Klystron failure
+1008191|Bucksbaum|Reliability|Timing drift sometimes better and worse
+1008191|Bucksbaum|Where were the biggest inneficiencies?|Camera settings need to be changed back and forth many times during the experiment
+1008191|Bucksbaum|Where were the biggest issues?|Laser saturates the inline camera, which prevents us from fine spatial overlap
+1008236|Yong|Controls Issues|Lost center of the slit due to slit motor issue, sc1 inline camera was not updating, one of the DSB slit blade was stuck
+1008236|Yong|DAQ Issues|DAQ issue related to a failing node, data mover issue
+1008236|Yong|Downtimes,causes and fixes for future|Above mentioned DAQ, FEL delivery, difficulties in laser outcoupling
+1008236|Yong|Lessons learned|Know your slits!
+1008236|Yong|Reliability|DAQ was not reliable, FEL delivery was not reliable without Tim, known ongoing problem of relying on a single person who knows the system well
+1008236|Yong|Sample Delivery Issues|Needle valve was not opening - need to power cycle the controller after connecting, setting on the controller needs to be set to "flow"
+1008236|Yong|Where were the biggest inneficiencies?|DAQ, laser outcoupling
+1008236|Yong|Where were the biggest issues?|DAQ, laser outcoupling
+1008275|Powers-Riggs|Controls Issues|nothing new
+1008275|Powers-Riggs|Where were the biggest issues?|minor: gas detector calibration at start
+1008276|Cryan|Controls Issues|Undulator moves failing unpredictably. Persistent PMPS issues related to beam class assertion meant we kept having to bypass PMPS features to use a beam class we needed, compatible with XLEAP pulses (low pulse energy).  issues we experienced with the photon energy scanning. I forgot (and might be good to note for the review) we (
+@tong_ju
+) have added an alarm to the NALMS system to indicate that the actual photon energy is not following the set point.
+1008276|Cryan|Downtimes,causes and fixes for future|Very significant amount of tune-up time for XLEAP. Limited the amount of data we were able to collect
+1008276|Cryan|Review specific issues posted to instrument elog|Timing drifts were a constant challenge. TPR drifts compromise data quality and laser x-ray timing. Also having to move laser off damage spots in beam transport system was a challenge and caused us to lose timing.
+1008276|Cryan|Where were the biggest inneficiencies?|Time spend trying to undersand undulator move
+1008306|Cheng|Downtimes,causes and fixes for future|WL and WL path, 200 UV laser alignment caused venting, likely due to pumping into the SmarAct mirror, in total lost 2 shifts on all the issues
+1008306|Cheng|Lessons learned|Do not bump the laser mirror, perhaps set up some solid references for the WL delay stage between configurations
+1008306|Cheng|Where were the biggest inneficiencies?|Dealing with GSS
+1008306|Cheng|Where were the biggest issues?|We had difficulties getting sample, needed to push GSS, and got sample the last minute
+1008339|Jahnke|DAQ Issues|Same as Rudenko. Lots of server failures. Server resets stopped working and we needed to start power cycling
+1008339|Jahnke|Downtimes,causes and fixes for future|Extended tuning time for the two-color FEL. Most of the first three shifts were spent tuning
+1008339|Jahnke|Lessons learned|We should schedule longer shifts for advanced tuning modes.
+1008339|Jahnke|Sample Delivery Issues|We observed some clogging of the nozzle after we removed the nozzle and investigated.
+1008339|Jahnke|Where were the biggest inneficiencies?|We were not well prepared to deal with the beam when running in the two-color mode. Beam sizes were very large and we did not have time to troubleshoot the beam delivery before the beam time started
+1008362|Ofori-Okai|Controls Issues|Motorization was fine. Jungfrau detector not working, debugged but not unstable. X-ray attenuator position was sometimes not correct
+1008362|Ofori-Okai|DAQ Issues|last 2 shifts, had issues with crashing every 30 minutes, not sure why, had to restart
+1008362|Ofori-Okai|Downtimes,causes and fixes for future|Jungfrau - will test during the summer. Attenuator - might be a flag we can look for in the future. Will also keep an eye on the scripting
+1008362|Ofori-Okai|Lessons learned|Stick to the plan! EVERYONE
+1008362|Ofori-Okai|Reliability|DAQ and Jungfrau unreliable
+1008362|Ofori-Okai|Sample Delivery Issues|no issues
+1008362|Ofori-Okai|Scripting Issues|Made lots of new scripts and need tweaking but good overall
+1008362|Ofori-Okai|Where were the biggest inneficiencies?|Too little concern from the users on the precision of their optics, had to fix things with Nick's help. Things not tight enough, etc.
+1008362|Ofori-Okai|Where were the biggest issues?|NOT sticking to the plan: there was a requested design for the probe - different than we thought it would be and had to make tweets. Made it work but got lucky with the schedule, had more prep time
+1008365|Chen|Controls Issues|Great to have: 'for loops' to exit graciously? (Ctrl+c concern)
+1008365|Chen|DAQ Issues|no, ami was unhappy but restarts would help
+1008365|Chen|Downtimes,causes and fixes for future|good, fix? (external control of He flow rate), 2 bottles connected better for swaps, PLC He flow (ProportionAIr)
+1008365|Chen|Lessons learned|Great to have: external control of He flow rate), 2 bottles connected better for swaps, PLC He flow (ProportionAIr)
+1008365|Chen|Review specific issues posted to instrument elog|timing
+1008365|Chen|Sample Delivery Issues|The cleanup was great. Note that to ensure haz waste bags are in the hutch and around the hood, they need to be in a haz container before users leave. Pumps returned in good condition
+
+rinse kit not to use on 20AD - 1 way loop not recirculating)
+1008365|Chen|Scripting Issues|drift correction, ctrl+c issue
+1008365|Chen|Where were the biggest issues?|SED cleanups concerns, remote control info, SPEC info on each pump needed.
+1008367|Castellano|Controls Issues|new LST function needed workaround and restarts -- major
+1008367|Castellano|DAQ Issues|issues with monitoring nodes (AMI related)
+1008367|Castellano|Downtimes,causes and fixes for future|lost hour from monitoring nodes down
+1008367|Castellano|Lessons learned|DCCM pre-edge artifacts mysterious.
+1008367|Castellano|Reliability|beam mostly reliable, overall good
+1008367|Castellano|Where were the biggest inneficiencies?|nothing significant
+1008367|Castellano|Where were the biggest issues?|AMI issue
+1008369|Gaffney|Controls Issues|TXAS SA setpoints, ATM shutter failure
+1008369|Gaffney|DAQ Issues|HSD, S3DF outage
+1008369|Gaffney|Downtimes,causes and fixes for future|Sample delivery, machine
+1008369|Gaffney|Lessons learned|Spatial overlap drift, clipping
+1008369|Gaffney|Reliability|Cryopumps controlles not reliable, IP diode
+1008369|Gaffney|Sample Delivery Issues|Acetonitrile delivery didn't work
+1008369|Gaffney|Scripting Issues|Recirculator GUI bug, makepeds
+1008369|Gaffney|Where were the biggest inneficiencies?|X-ray alignment and sample delivery
+1008369|Gaffney|Where were the biggest issues?|Sample delivery
+1008376|Schmitt|Controls Issues|Cold cathode interlocking the valve in the beamline
+1008376|Schmitt|Downtimes,causes and fixes for future|beam was done for 5 hours because of the first HPS issue. Personels were available at midnight when it occurred. We were not able to resume. There was a second HPS alarm in the same day which got resolved around 5pm. But the beam did not come back until 8pm.
+1008376|Schmitt|Lessons learned|Don't use the middle level of the garage for now. Don't try untested goose patterns.
+1008376|Schmitt|Reliability|HPS alarm triggered once, which killed 5 hours of beamtime
+1008376|Schmitt|Sample Delivery Issues|There is not enough vertical clearance between the garage slots. The metal spring got bent during transfer. There is potentially a bad slot in the middle level of garage.
+1008376|Schmitt|Scripting Issues|hutch python sometimes does not kill an active run in DAQ
+1008376|Schmitt|Where were the biggest inneficiencies?|Sample delivery, X-ray delivery and timing.
+1008376|Schmitt|Where were the biggest issues?|Sample delivery and HPS. The users came with the primary sample un-screened by X-rays; one shift was lost.
+1008445|Cordones|Controls Issues|SDS Valve Expert Screen Not Responsive
+1008445|Cordones|DAQ Issues|Piranha issue that meant we couldn't use TTFEX. 1 Hz damage on Axis camera
+1008445|Cordones|Downtimes,causes and fixes for future|S3DF backing up, couldn't do small data analysis
+1008445|Cordones|Lessons learned|Working around laser thermal drifts over course of several hours
+1008445|Cordones|Reliability|SVLS: Lost encoder strip, ran openloop. Axis camera resets parameters when IOC is rebooted
+1008445|Cordones|Sample Delivery Issues|HPLC pump leak at o-ring, had to be replaced. Nozzles clogging overnight - pressurized gas cleaning not working
+1008445|Cordones|Where were the biggest inneficiencies?|Still slow (~3 hrs) to go from start of shift to data acquisition
+1008445|Cordones|Where were the biggest issues?|S3DF down, laser thermal drift
+1008449|Xavier|Controls Issues|Nothing major, some IT and server issues
+1008449|Xavier|DAQ Issues|Last-minute integration of off-axis camera in the DAQ went very smoothly but may have caused some last-minute unforeseen workload
+1008449|Xavier|Downtimes,causes and fixes for future|Accelerator downtime for 7 hours, challenging if you only have few shifts
+1008449|Xavier|Lessons learned|Testing a week in advance was very beneficial. Keeping young PI focused on the science is important. Sheet jet taxes the limited capability of SC2.
+1008449|Xavier|Sample Delivery Issues|Vent/cleaning catcher takes some time. Ball of ice in the catcher is not fixable by venting. Chamber pressure much too high, causing stress on the turbos. Need to consider this for future experiments (may want to improve vacuum efficiency).
+1008449|Xavier|Scripting Issues|No scripts
+1008449|Xavier|Where were the biggest inneficiencies?|Communication between shifts (Sandra being out of office for part of the experiment, switch between night shifts) could be improved
+1008454|Rocca|Controls Issues|3 hardware failures - 2 are fixed (thanks Jim!). Power supply for pulse picker spindle (stole different one from XCS), cleaned spindle and fixed homing. Lost another hexapod. mxi longstage - needed to reconfigure on the first shift. Stage parameters need to be remeasured. PV values don't come as they should after reboot. Had to change major component of MXI because it stopped moving/homing
+1008454|Rocca|DAQ Issues|No major issues - sometimes there's a ~1 minute lag before it starts counting. Sometimes DAQ needs to be rebooted after 5 shots, very annoying, need controls resources for upgrade
+1008454|Rocca|Downtimes,causes and fixes for future|DAQ slows us down by ~50%
+Hexapod - need to send some out for repair
+Pulse Picker
+1008454|Rocca|Lessons learned|think about normal incidence - even at 2w
+1008454|Rocca|Reliability|DAQ reliability not good :( AS USUAL
+1008454|Rocca|Review specific issues posted to instrument elog|done
+1008454|Rocca|Sample Delivery Issues|down with Fedex - unable to deliver to the lab
+1008454|Rocca|Scripting Issues|Scripting was good! - we had time to work on it
+1008454|Rocca|Where were the biggest issues?|Pulse picker, hexapod died DAQ
+1008455|Ros|Controls Issues|not a ton of time to prep QADC
+1008455|Ros|DAQ Issues|weird Jungfrau 4 issues that happens every now and then,, awkward Jungfrau things
+1008455|Ros|Downtimes,causes and fixes for future|needed accesses to get crystals to IP
+1008455|Ros|Lessons learned|wear gloves with reservoirs or any items that have handled chemicals, not wearing goggles, leaving pumps on with things disconnected flying around, could've gotten liquid on HV modules
+1008455|Ros|Sample Delivery Issues|users made their own injectors which were not quite holding up for jetting, lots of downtime to make those work
+1008455|Ros|Where were the biggest inneficiencies?|Sample injectors
+1008455|Ros|Where were the biggest issues?|trying to get things to work led to rushing led to not doing things properly or handling things properly
+1008458|Marangos|Controls Issues|GIGE Cameras switching randomly between trigger states: CRIX06, TM2K2. Sluggishness on camViewer
+1008458|Marangos|DAQ Issues|Smalldata: (user error) integrating detector out of partition screws up smalldata file. HSDs causing errors. AMI: issue with not seeing goosed/ungoosed shots (working on "resonance").
+1008458|Marangos|Downtimes,causes and fixes for future|RIX stopper tripped everything twice: had to do work around with ACR that cost about half an hour of beam per hutch access. Needs to be fixed.
+1008458|Marangos|Sample Delivery Issues|Generally worked!
+1008469|Cao|Controls Issues|Stable
+1008469|Cao|DAQ Issues|A few,  jira ticket was made, might be because of a hiccup of the machine, need to make more robust? Recommended to keep Grafana open to monitor. 
+
+Add this to Grafana general page?
+
+Smalldata issue (S3DF issue) during 2 of the shifts, - file system error & running on reservation, other jobs were also running. Once they were killed, it was fixed
+1008469|Cao|Lessons learned|pay attention to a exp specific grafana
+thinking of possible challenges
+1008469|Cao|Review specific issues posted to instrument elog|off by 1, issue with XRT spectrometer- did not affect us
+1008469|Cao|Scripting Issues|Stable
+1008469|Cao|Where were the biggest inneficiencies?|alignment of beamline - took very long, things that weren't obvious (mono in/out) 
+XPP to XCS differences
+alignment LODCM with Silicon crystal is difficult
+1008480|Seo|Controls Issues|in shift summary, x-ray pulse was jumping, and pointing was shifted
+
+spent ~15min to optimize x-ray energy, bc configuration issue
+
+smallData was oaky after intial fix
+
+cable cleanup needed, too messy (controls & detectors)
+1008480|Seo|DAQ Issues|S3DF down (now recovered, cause still unknown), XTCS prep, 'restart daq' configuration issue
+1008480|Seo|Downtimes,causes and fixes for future|Compressor failure, overnight swap, second shift beam was down for ~5hours
+1008480|Seo|Lessons learned|Having backup was very beneficial, laser group
+1008480|Seo|Scripting Issues|second day jF smallData issue (detector team has replacement parts, unsure of cause)
+1008480|Seo|Where were the biggest inneficiencies?|Remote capabilities did not work. A huge amount class IV led to less control time, and less ops testing.
+1008487|Orville|Controls Issues|not large number of issues for mfx controls
+1008487|Orville|DAQ Issues|IMMENSE, daq2 is not stable, requires constant support, really really difficult to run user experiments in evenings or on weekends
+1008487|Orville|Downtimes,causes and fixes for future|ACR couldn't fix a kylstron (delivered not the energy asked for), acr struggled maintaining the beam, daq and detector issues caused for constant downtimes to restart itself and other issues with pedastals, ami2, etc. REALLY REALLY DIFFICULT WEEK OF BEAM
+1008487|Orville|Lessons learned|we don't have enough staff for the push to LCLS2 daq and they are required to work round the clock to make ops happen
+1008487|Orville|Reliability|not reliable at all in any way
+1008487|Orville|Review specific issues posted to instrument elog|logged all instances of detector/daq related problems
+1008487|Orville|Sample Delivery Issues|samples did have some issues
+1008487|Orville|Where were the biggest inneficiencies?|constant loss of time
+1008487|Orville|Where were the biggest issues?|the daq and acr not giving the right beeam energy
+1008500|Guehr|Downtimes,causes and fixes for future|we have XR loss due to BLM
+1008500|Guehr|Lessons learned|AcAc is a good sample for photochemistry optimization
+1008500|Guehr|Reliability|We have AcAc to help us optimize spatial and temporal overlaps. This gives us very high confidence on the experimental conditions. The small signal level can be due to low absorption of UV at 266 nm.
+1008500|Guehr|Sample Delivery Issues|Just the heating up time is long on the oven.
+1008500|Guehr|Where were the biggest inneficiencies?|waiting time for the data processing?
+1008500|Guehr|Where were the biggest issues?|Although we have now AcAc showing good signal but other oven sample still have small signal. We will need to accumulate quite a long time for the S/N ratio
+1008522|Bradforth|Controls Issues|Maybe SVLS chiller?
+1008522|Bradforth|DAQ Issues|Piranha timing changed
+1008522|Bradforth|Downtimes,causes and fixes for future|NEH PCW dropped laser. Laptop switched off the laser. Chiller troublesshooting
+1008522|Bradforth|Lessons learned|Flush longer between sample changes
+1008522|Bradforth|Reliability|Configuration control needs imprroving
+1008522|Bradforth|Review specific issues posted to instrument elog|IM1K1 YAG1 damaged?
+1008522|Bradforth|Sample Delivery Issues|Pyrazine contamination issue. Buffer Bradforth sample blocking the recirc
+1008522|Bradforth|Scripting Issues|Makepeds not working? Hutch python for chemRIXS. ATM feedback script
+1008522|Bradforth|Where were the biggest inneficiencies?|Sample changes take time. Timing drifts
+1008522|Bradforth|Where were the biggest issues?|Running 33 kHz - chiller was off in tiles. Spatial jitter, spatial profile. Timing drifts.
+1008534|Dauskardt|DAQ Issues|behaved good, last shift was slow with few crashes
+1 detector (not heavy on resources)
+l3f issues- filter tags events with good/bad, tag options were changed to veto (which is bad)
+1008534|Dauskardt|Downtimes,causes and fixes for future|ID solution for hot plate needs for optimal combustion rxn
+1008534|Dauskardt|Lessons learned|laser issue, (previous laser test wasn't sufficient), try not mount detector components on hot plate
+epix temperature was affected pedestal level
+1008534|Dauskardt|Scripting Issues|Good, few bugs, but fixed quickly
+1008534|Dauskardt|Where were the biggest issues?|extra heating needed for sample to reach combustible temp
+1008539|Galtier|Controls Issues|some issues out of our hands (s3df). Had to reboot some nodes. Last shift - VISAR PCs would not accept contains from IOCs, did some troubleshooting since then and still no resolution. Had to move data by hand.
+1008539|Galtier|DAQ Issues|Unstable - issues with alliums, VISAR, etc
+1008539|Galtier|Downtimes,causes and fixes for future|s3df. took a long time to check if seed was right
+1008539|Galtier|Lessons learned|Engineering improvements for the future - blast shield issue. Questars -
+1008539|Galtier|Reliability|DAQ (as usual), and alvium
+1008539|Galtier|Sample Delivery Issues|yes - first 3 shifts, the samples were destroyed because we underestimated fragicide. Also, entire clean tent was removed and we had to share a small space with CXI and MFX. Blast shields destroyed after each shift, broke a cartridge after sandwiching blast shields and it made the fragicide worse
+1008539|Galtier|Where were the biggest inneficiencies?|alignment of x-rays -- had trouble finding where the drift was. Took 5 hours before we could collect data. Maybe can see what other hutches do to align system
+1008539|Galtier|Where were the biggest issues?|s3df down
+1008548|Natan|DAQ Issues|Yes, DAQ crashed b/c a node, DAQ transition failed for a few times; DAQ computer froze for a few times, needed to restart the computer
+1008548|Natan|Downtimes,causes and fixes for future|It took ACR longer to establish usable FEL after PAMM
+1008548|Natan|Lessons learned|The upstream photodiode was seeing more than 200nm, we fixed it by adding prism and lens tube; BNC cable stress release for the photodiodes; Alvium for the outcoupling laser needs to be properly focused
+1008548|Natan|Reliability|The same as DAQ issue
+1008556|Ihme|Controls Issues|very few
+
+pump/probe: better way data for on/off shots?
+1008556|Ihme|DAQ Issues|very few, edr0, repetition rate was off (reset helped)-lcls wide
+1008556|Ihme|Downtimes,causes and fixes for future|Work with detector group to address the gain mode issue
+LJ kapton frame adjustments relating to zyla
+1008556|Ihme|Lessons learned|Check if issues are slac-wide
+1008556|Ihme|Sample Delivery Issues|None, went great, volume of sample was lost in box (small hiccup)
+
+HPLC was great, no replacement needed. Remote control HPLC (flowrate, on/off), SED Bob still looking into this
+
+Selector box would be great.
+1008556|Ihme|Scripting Issues|very few
+1008556|Ihme|Where were the biggest inneficiencies?|Detector issue, ePix, find a solution gain mode, switch to jungfrau helped (modules were swithced)
+JF being flipped: Looking into a better way to deploy, better communication would have led to earlier fix. epix2km issues.
+1008595|Lindenberg|Controls Issues|yag ioc, hutch python lost function crl2, motions,
+1008595|Lindenberg|DAQ Issues|jF issues
+1008595|Lindenberg|Lessons learned|We need more sample pre-analysis & more time at XCS,, XPP He will need to scan sample position instead of keeping same location
+
+Last-minute ask, about 400nm to 2 microns, with knife-edge scanning needed, was done off-shift,, users were understandingn of it cutting into their beamtime, (UED they did 2 microns, so not 100% is if it would work at XCS which it did!)
+1008595|Lindenberg|Review specific issues posted to instrument elog|jF, controls-related issues
+1008595|Lindenberg|Scripting Issues|motions
+1008595|Lindenberg|Where were the biggest issues?|jF and control issues
+1008603|Hartley|Controls Issues|setup can take 2x long because we need to finish cable management project
+- need the right connectors, motor manager values wrong
+- one of the stages wasn't initialized correctly
+1008603|Hartley|DAQ Issues|DAQ crashed between runs, had to restart each time. Big inefficiency.
+1008603|Hartley|Downtimes,causes and fixes for future|Many downtimes. Need to make sure we don't have things in the back reflection from the beam
+1008603|Hartley|Lessons learned|back reflection problem, catcher robustness, critical motors not working, scripting, communication on new systems
+1008603|Hartley|Reliability|Everything above - affected reliability
+1008603|Hartley|Review specific issues posted to instrument elog|see above
+1008603|Hartley|Sample Delivery Issues|Pipe used on the catcher was pulling too hard, should change how they're connected
+1008603|Hartley|Scripting Issues|had to do things manually, scripting was not polished because of the complicated setup
+1008603|Hartley|Where were the biggest inneficiencies?|Who owns what? Loss of communication with engineering, when/why changes to design were made. We have known stages/devices but have to wait for them to be released, Cable management project will help address
+1008603|Hartley|Where were the biggest issues?|complicated system with a lot of systems, so there wasn't a lot of time to solve problems AND install new systems in parallel, maybe more time would help
+1008616|Zhang|Controls Issues|jf control issues
+1008616|Zhang|DAQ Issues|a bunch
+1008616|Zhang|Downtimes,causes and fixes for future|large acr related issue with the missed timing change, things were bugging because of it and lost a lot of time
+1008616|Zhang|Lessons learned|after a power dip check the timing at ACR as well to make sure we don't lose beamtime
+1008616|Zhang|Reliability|somewhat but not enough
+1008616|Zhang|Sample Delivery Issues|fine
+1008616|Zhang|Where were the biggest inneficiencies?|losing time trying to figure out an issue overnight with having to activate the phone tree
+1008616|Zhang|Where were the biggest issues?|learning how to use the Jungfrau
+1008628|Kushel|Controls Issues|Network issues, transceiver failed and had to be replaced. Spokesperson decided to try and limp along without it (because repaire would take a few hours), we found out in final hours of the day that we could no longer collected data with any DAQ scans.
+1008628|Kushel|DAQ Issues|DAQ became unstable because of network issue (transceiver failed)
+1008628|Kushel|Downtimes,causes and fixes for future|X-ray beam delivery was interrupted during one of the shifts. BTM alarm but NC did not shut off. RP investigation and receiving approval to continue took a few hours.
+1008628|Kushel|Reliability|Pegasus coarse Y motor coupling disengaged twice. Needed threadlock and reasembly. Note that Y scanning speed was high. Making tiny steps with motors for wire scan is very tricky, can be unreliable. We had to tweak motor settings to help with reliability.
+1008628|Kushel|Review specific issues posted to instrument elog|Funky attenuator. There is no record of this in the archive but Andy removed it (only possible via caput) and we started seeing signal.
+1008628|Kushel|Sample Delivery Issues|None. Teflon targets are very thick, we have double Z stack now to compensate for it.
+1008628|Kushel|Scripting Issues|Intern Cole did a fantastic job together with James to get a knife edge data analysis script ready. Script was further refined during the beamtime, because results were sometimes incorrect or not as reliable. Script is still being further refined for upcoming experiments.
+1008628|Kushel|Where were the biggest inneficiencies?|See above
+1008628|Kushel|Where were the biggest issues?|Wire scan took a lot of time. The results of the analysis did not correspond to mirror movements and WFS reading.
+1008643|Follmer|Controls Issues|rowland setup (rowland crystal on vH spectrometer), sample stage needed to move due to sharp angles, but gon sample x (mm) did not look to be moving as expected (Tim helped with this as well).  -Range of motion caused concern, X and Z cables had been switched, but NOW has been fixed. 
+
+Top slit blade (sample slit) (encoded motor) beckhoff, not moving --Carolyn to check
+
+Sequencing timing: Control + C fix done
+1008643|Follmer|Downtimes,causes and fixes for future|pump tests (SED and ASC)
+1008643|Follmer|Lessons learned|Discussions with timing and PCDS about timing jumps. How to make more robust. Always check X-ray pointing for verification. Sample delivery, more challenging, due to large protein size, protein dependent.
+1008643|Follmer|Review specific issues posted to instrument elog|Timing issues
+1008643|Follmer|Sample Delivery Issues|yes, refer to line 5
+1008643|Follmer|Where were the biggest inneficiencies?|SED ask droplet on demand, and ask for repeatability test for larger protein samples. Protein synthesis production, difficult to ask for sample for testing. Raymond: order higher volume reservoir vessels (currently stuck on purchasing). Currently 7ml in circulations. Recapture of sample would be preferred. Staff support?= Could have helped to have people with more experience.
+1008647|Kern|Controls Issues|usually hiccups
+1008647|Kern|DAQ Issues|usual
+1008647|Kern|Downtimes,causes and fixes for future|normal tape drive fixing
+1008647|Kern|Lessons learned|work more with scrubber before deploying again, pretest crystals at synch
+1008647|Kern|Reliability|epix100 striping
+1008647|Kern|Sample Delivery Issues|those are on berkeley end, went well enough to run out of sample
+1008647|Kern|Scripting Issues|daniel has awesome alignment he will be writing
+1008647|Kern|Where were the biggest inneficiencies?|trying to align crystals
+1008647|Kern|Where were the biggest issues?|samples shipping here
+1008652|Gopalan|DAQ Issues|jF down, now at ASC trying to debug issue/concern (Dan)
+elog message posted..
+1008652|Gopalan|Downtimes,causes and fixes for future|yag3: couldn't reboot ioc, camera , reboot fixed this.
+1008652|Gopalan|Lessons learned|last minute request, don't trust users too much
+1008652|Gopalan|Reliability|jF down
+1008652|Gopalan|Review specific issues posted to instrument elog|yes, jF
+1008652|Gopalan|Where were the biggest inneficiencies?|last minute asks even though the team had previous meetings... users also were not experienced, needed extra support from staff
+1008672|Picon|Controls Issues|Have to keep bypassing the beam-class in PMPS.  Had issues with undulator scanning (this may have been more prevalent with Cryan experiment).
+1008672|Picon|Downtimes,causes and fixes for future|XLEAP tunup and X-ray reliability with frequent trips
+1008672|Picon|Review specific issues posted to instrument elog|nothing
+1008672|Picon|Where were the biggest issues?|Having to bypass PMPS issues.  Other than the long tunup.
+1008879|Gee|DAQ Issues|DAQ2/AMI2 issues
+1008879|Gee|Downtimes,causes and fixes for future|DAQ problems and imaging issues...tickets started
+1008879|Gee|Lessons learned|autoMFX went well (undulator pointing practice with hutch python), alignment of beam at DG1 using crosshairs in camera
+1008879|Gee|Sample Delivery Issues|need new cone to not block Kb XES
+1008879|Gee|Where were the biggest inneficiencies?|utilizing new DAQ during weekend evening shifts
+1008879|Gee|Where were the biggest issues?|laser alignment was tough
+1008942|Dehe|Downtimes,causes and fixes for future|ACR/accelerators, peds issues, setup swaps/SED
+1008942|Dehe|Lessons learned|a lot of value in automated scripts, something obvious for laser shutter
+1008942|Dehe|Reliability|reliable at times, not during others
+1008942|Dehe|Review specific issues posted to instrument elog|we posted them to elog
+1008942|Dehe|Sample Delivery Issues|yes, issues with samples, some drop making problems
+1008942|Dehe|Scripting Issues|cant really do autoMFX/scripts
+1008942|Dehe|Where were the biggest inneficiencies?|needing to do laser work during to fix stuff
+1008942|Dehe|Where were the biggest issues?|laser shutter, occasional drop issues, delay stage/goose problems, TT, T0 finder
+1008951|Driver|Controls Issues|Beckhoff not very stable. Some things not motorized - SC1 laser shutter (will follow up). Limit switches on gas jet translation. Detector power supply IOC issue
+1008951|Driver|DAQ Issues|Yes - issues of certain combinations of alvuims could not be in the DAQ at the same time (ex: tt and uv)
+1008951|Driver|Downtimes,causes and fixes for future|standard for a new sample chamber. More accurate reference laser (TT)
+1008951|Driver|Lessons learned|DG4 limits, about cVMI
+1008951|Driver|Reliability|gauges (CXI and cVMI)
+1008951|Driver|Sample Delivery Issues|at some point wanted higher gas pressure so changes regulators
+1008951|Driver|Where were the biggest inneficiencies?|Lack of a thorough plan for cVMI installation
+1008951|Driver|Where were the biggest issues?|Violated RP procedures because of misreading the lens state at DG2. TMO team involvement late and not quite enough because of multiple schedule conflicts and personnel availability. Many things had to be redone multiple times
+1008953|Tiwari|DAQ Issues|instability is frustrating, weekend night shifts are difficult when on call doesn't answer, relying too much on Gabriel///Vandana beamtime was actually pretty good on daq front
+1008953|Tiwari|Downtimes,causes and fixes for future|acr things
+1008953|Tiwari|Lessons learned|more comms//tested more, transfocator issues
+1008953|Tiwari|Reliability|difficult with daq
+1008953|Tiwari|Review specific issues posted to instrument elog|daq realted problems all the time
+1008953|Tiwari|Sample Delivery Issues|orville had sample issues
+1008953|Tiwari|Where were the biggest inneficiencies?|reastarting the daq often made this way slower
+1008953|Tiwari|Where were the biggest issues?|daq+acr was slow+acr was not able to ficx klystron and couldnt deliver
+1008961|Czapla|Controls Issues|pulse picker issue (~1 hr)
+1008961|Czapla|DAQ Issues|for some reason it worked reliably
+1008961|Czapla|Downtimes,causes and fixes for future|pulse picker issue (cleaned, software still dumb), timing jumps (working on it)
+1008961|Czapla|Lessons learned|Eric learned something, Bob learned something after experiment
+1008961|Czapla|Reliability|timing jumps (briefly)
+1008961|Czapla|Review specific issues posted to instrument elog|nope
+1008961|Czapla|Scripting Issues|nope
+1008961|Czapla|Where were the biggest issues?|double birthday during beamtime
+1008968|Galtier|Controls Issues|so many: substituting for broken hexapod, cables issues
+1008968|Galtier|DAQ Issues|not really
+1008968|Galtier|Downtimes,causes and fixes for future|not really
+1008968|Galtier|Lessons learned|don't use piezo because its suck - need better rotation stages, trust in your heart
+1008968|Galtier|Reliability|piezo
+1008968|Galtier|Where were the biggest inneficiencies?|no diode behind crystals
+1008968|Galtier|Where were the biggest issues?|piezo stability
+1009017|Gate|Controls Issues|SC1 inline camera still needs some work to be pvDAC camera that can be switched between IOC and DAQ camera
+1009017|Gate|DAQ Issues|Small data producer had issue when the events number was too low, some detector was damaging
+1009017|Gate|Downtimes,causes and fixes for future|We only got ~2.5 hours FEL delivered out of 12 hours, when it was delivered it was very unstable, two issues happening simultaneously: HVAC caused long down time and the BCS faults caused beam dropped all the time that required ACR operator consistently cleared it
+1009017|Gate|Lessons learned|In-house proposal using CXI would be good to involve CXI scientists; it's worth to check the white light quality in advance, especially after beamline movement
+1009017|Gate|Reliability|We only got ~2.5 hours FEL delivered out of 12 hours, when it was delivered it was very unstable, two issues happening simultaneously: HVAC caused long down time and the BCS faults caused beam dropped all the time that required ACR operator consistently cleared it
+1009017|Gate|Scripting Issues|Small data producer had issue when the events number was too low
+1009017|Gate|Where were the biggest inneficiencies?|FEL delivery
+1009017|Gate|Where were the biggest issues?|FEL delivery
+1010804|Yano|Controls Issues|rewired LCLS THX to Gabe and wilko
+1010804|Yano|DAQ Issues|usual
+1010804|Yano|Downtimes,causes and fixes for future|usual tape downs
+1010804|Yano|Lessons learned|Guide them stronger to avoid POCs doing extra work
+1010804|Yano|Reliability|FFB time lost, machine time lost, many random downs
+1010804|Yano|Sample Delivery Issues|figured out limitations of tape drive for certain buffers
+1010804|Yano|Where were the biggest issues?|users always get excited for things
+1010805|Follmer|Controls Issues|lost nodes and Silke had to rewire direction of things
+1010805|Follmer|DAQ Issues|struggled a bit with the daq
+1010805|Follmer|Downtimes,causes and fixes for future|long period of photoinjector going down, safety trip out of our control
+1010805|Follmer|Lessons learned|upstream scatter hitting spectrometer should be shielded, deployed camviewer that is delicate right now,
+1010805|Follmer|Reliability|struggle
+1010805|Follmer|Review specific issues posted to instrument elog|bleed on mec yag, looking into it
+1010805|Follmer|Sample Delivery Issues|actively decided to switch from MESH to HVE sooner than expected, analysis based more so, one day with some clogging problems, deploying after shift when tired led to unnecessary troubleshooting
+1010805|Follmer|Scripting Issues|a few code things came up
+1010805|Follmer|Where were the biggest inneficiencies?|gas cell through mirror alignment
+1010805|Follmer|Where were the biggest issues?|FEE attenuator blades are v sticky, Parker Y still not happy, pulsepicker drama, spec alignment done on center of rotation of the foil to not offset in z, aligning in general
+1011629|Sawada|Controls Issues|Ion pump controller in XRT off -> has wrong power cable
+Power cable on Zlya not robust
+DAQ partition not coming up
+Alvium not working
+EMP issues not resolved
+1011629|Sawada|DAQ Issues|No issues - some PCDS upgrade has affected the yag insertion (same issue for all hutches)
+DAQ ports are dying, need to see if there are some not in use that we can switch over to
+1011629|Sawada|Downtimes,causes and fixes for future|Wring xyz stack - configuration control issue
+1011629|Sawada|Lessons learned|Need to improve MPI, EMP
+1011629|Sawada|Reliability|Considering we changed our approach to alignment, we were able to shoot for long. DAQ was very reliable.
+1011629|Sawada|Review specific issues posted to instrument elog|Need maintenance: DAQ triggers, etc
+1011629|Sawada|Scripting Issues|need a script that forces out the configuration
+1011629|Sawada|Where were the biggest inneficiencies?|Could gain a lot of time for data collection if the SPL setup at start of shift went faster (similar to LPL)
+1012048|Simon|DAQ Issues|Several server crashes, we could recover from those pretty easily. There was an issue with a firmware update (between shifts) that caused significant downtime for piranha cameras.
+1012048|Simon|Lessons learned|More tuning time for XLEAP would be useful
+1012048|Simon|Scripting Issues|We could probably do some work to improve the analysis workflow. We dont have quite the robustness that we would like.
+1012048|Simon|Where were the biggest inneficiencies?|Having to chase timing meant that we had to do much larger delay scans. If timing were more stable, ATM were more sensitive, or XLEAP had more pulse energy then tracking timing drifts would have been easier.
+1012048|Simon|Where were the biggest issues?|We struggled with count rates due to low XLEAP performance and limitations with gas density. 
+The laser intensity was a bit low, we could have used 10-times more vector potential.
+1012049|Centurion|Controls Issues|sc1 inline was addressed yesterday!
+1012049|Centurion|DAQ Issues|nodes causing problems, elog grabbed and assigned to same ticket so we see how often it is
+1012049|Centurion|Downtimes,causes and fixes for future|ACR was unable to deliver 15 because of klystron, unable to meet users request; machine related problems
+1012049|Centurion|Lessons learned|temperature fluctuations in hutch are not good for the laser--something to consider addressing with the laser being near the door being actuated often
+1012049|Centurion|Sample Delivery Issues|cell got very dirty in the experiment and had to really be cleaned; first experiment 15keV was not working
+1012049|Centurion|Where were the biggest inneficiencies?|lost time to repeating things, will in future measure max laser pulse
+1012049|Centurion|Where were the biggest issues?|needed to hit very specific metrics that required repeating measurements for beamtime, had to tweak laser to be where we wanted
+1012110|Lane|Controls Issues|things worked well
+1012110|Lane|DAQ Issues|Jungfrau gain switching was leading to the visualization of hits when there weren't hits
+1012110|Lane|Downtimes,causes and fixes for future|A few random alarms
+1012110|Lane|Sample Delivery Issues|mostly this problem, users had lots of incompatibility with jetting since there weren't great nozzle lengths for them, not enough reservoirs, didn't mix their own sample right
+1012110|Lane|Where were the biggest inneficiencies?|didn't have time to commission ultra fast well
+1012110|Lane|Where were the biggest issues?|weird detector imaging lead to a bit of questioning,
+1012124|Oberthuer|Controls Issues|Pegasus X motor moves very slowly, will be looked into
+1012124|Oberthuer|DAQ Issues|Data movers stopped working. Lost several hours of beamtime. Fixed before the second shift, then ran fine
+1012124|Oberthuer|Downtimes,causes and fixes for future|Accelerator cooling issues, rotameter needed to be swapped. Several hours of downtime. Load lock pump failed at start of the commissioning, caused several hours of downtime at start of commissioning and significant off-shift work
+1012124|Oberthuer|Lessons learned|Two days of commissioning is really great and helped us be completely ready for the experiment, contributing to experimental success. Having some time after commissioning to fix things was really essential: Pegasus washer, vacuum leaks etc could be addressed
+1012124|Oberthuer|Reliability|OK overall. Pegasus is reaching end of life. Pump/gauges seem to suffer from corrosive gasses
+1012124|Oberthuer|Review specific issues posted to instrument elog|DAQ, accelerator downtime
+1012124|Oberthuer|Sample Delivery Issues|Pegasus Y fine motor completely stripped due to use over the years, needs to be fixed. Pegasus stage is very wobbly, can't be repaired in the moment
+1012124|Oberthuer|Scripting Issues|Autorun keeps timing out (daq run number takes too long to find with elog posting script)
+1012124|Oberthuer|Where were the biggest inneficiencies?|During experiment: sample delivery
+1012124|Oberthuer|Where were the biggest issues?|Large bore Pegasus is not immediately compatible with SC1 chamber. The teflon washers (which were not used for any SC2 experiments) were suddenly essential to withstand the pull by the catcher turbo connection. We did not have washers. We can also not find the catcher with the smaller T-junction that would make the large bore Pegasus compatible with the catcher turbo. Pegasus repair/troubleshooting: why do we not have spare nuts??? Very special length, and no spares!!!
+1012159|Wolf|Controls Issues|pretty good for both
+1012159|Wolf|DAQ Issues|not as many issues, normal occurances
+1012159|Wolf|Downtimes,causes and fixes for future|gas cell cleaning; last entire shift to no beam
+1012159|Wolf|Lessons learned|animal control along linac
+1012159|Wolf|Sample Delivery Issues|Wolf had clogged gas cell; if they pump too hard then we need to clean the gas cell way more
+1012159|Wolf|Where were the biggest inneficiencies?|needing gas cell during shift, still got data but could've had even more
+1012159|Wolf|Where were the biggest issues?|losing beam to uncontrolled circumstance on a 2 day shift
+1012169|Martin|Controls Issues|hexapod failed potentially due collision
+1012169|Martin|DAQ Issues|very stable
+1012169|Martin|Downtimes,causes and fixes for future|thin diamond window is still not working
+1012169|Martin|Laser issues|- backreflections are still an issue
+- DM was not at the right deformation, which prevented us to obtain gaussian profile beam shape
+1012169|Martin|Lessons learned|- python control is not optimum (e.g. integrating operation.py)
+- MPI, MXI and FXRTS motors limit switch cannot be controlled (including dedicated control screen)
+1012169|Martin|Reliability|not clear what this means, so skip
+1012169|Martin|Where were the biggest inneficiencies?|MPI motors are too slow
+1012169|Martin|Where were the biggest issues?|- motor limit switches not controllable
+- broken hexapod
+- backreflections
+- DM not normalized
+1012318|Khalil|Controls Issues|PMPS issues, vacuum interlock
+1012318|Khalil|DAQ Issues|DAQ node died again, XPM conflict, computer system update brought down DAQ
+1012318|Khalil|Downtimes,causes and fixes for future|Machine downtimes
+1012318|Khalil|Lessons learned|ATM x-moves changes ATM arm lenght (different pixel position)
+1012318|Khalil|Reliability|ok if we had beam
+1012318|Khalil|Sample Delivery Issues|No major issues, drained some sample because outlet was not correct
+1012318|Khalil|Where were the biggest issues?|A lot of machine issues
+1012343|Poullain|DAQ Issues|sometimes need to restart daq; py-XPM restart; drp and server down
+1012343|Poullain|Downtimes,causes and fixes for future|lost FEL overall 5 hrs;
+1012343|Poullain|Lessons learned|background from XR and UV are high; slit down the XR beam help (380 eV)
+1012343|Poullain|Sample Delivery Issues|we need to flush the nozzle to make sure no clog
+1012343|Poullain|Scripting Issues|still need to decide how to do coincidence script
+1012343|Poullain|Where were the biggest inneficiencies?|not known where to look for the iso-bromoform feature in the data
+1012343|Poullain|Where were the biggest issues?|seems data feedback is slow. Probably still room to make it faster. Need to reduce the background from UV and XR-only other molecules
+1012354|van Thor|Controls Issues|QADC funky, server problems
+1012354|van Thor|DAQ Issues|restart DAQs
+1012354|van Thor|Downtimes,causes and fixes for future|timing and troubleshooting cellulose
+1012354|van Thor|Lessons learned|CXI has greater capability than we thought!!! fun news
+1012354|van Thor|Reliability|ACR hiccups, timing jump redo timing after finding out, figuring out the rings
+1012354|van Thor|Sample Delivery Issues|many, had issues trying to run at vacuum with cellulose
+1012354|van Thor|Where were the biggest issues?|figuring out sample problems, ended up just switching to helium
+1012358|Worner|DAQ Issues|DAQ performed well mostly. We had an issue with SP1K4-gige
+1012358|Worner|Downtimes,causes and fixes for future|Fire in cryoplant. Losing beam with 90 minutes to go in shift 3 after having established good pump-probe signal was tough.
+1012358|Worner|Review specific issues posted to instrument elog|There are too many posts on updating the slit positions.
+1012358|Worner|Scripting Issues|We had and issue with transferring scanTab data to S3DF.
+1012358|Worner|Where were the biggest inneficiencies?|We struggled with calibrating the spectrometer efficiently and then making a decision about where to scan. It was more difficult for the second shift because we were trying to rectify new measurements with the previous settings. We need to think about how this can be made more efficient. This is probably because we need to adjust the spectrometer setting between the two colors. If the spectrometer range was wider, this would not require as many changes.
+1012358|Worner|Where were the biggest issues?|Fire in cryoplant. Losing beam with 90 minutes to go in shift 3 after having established good pump-probe signal was tough.
+1012359|Young|Controls Issues|PMPS issues, 'RIX Tran' faults, CRIX Vacuum IOC bad state
+1012359|Young|DAQ Issues|AMI_morecores really helpful
+1012359|Young|Downtimes,causes and fixes for future|Machine
+1012359|Young|Lessons learned|Overfilling the optics to get smallest laser spot lead to drifts. Two-photon ionization with 266 nm not possible. Be very concrete when filling out the questionnaire with Linda.
+1012359|Young|Reliability|Machine issues, X-ray pointing drifts
+1012359|Young|Sample Delivery Issues|No, sample behaved better than last time (smaller conc, laser spot smaller)
+1012359|Young|Scripting Issues|Undulators get stuck during fly scans
+1012359|Young|Where were the biggest inneficiencies?|Trying 266 nm and then pivoting to 800 nm.
+1012359|Young|Where were the biggest issues?|Laser drifts.
+1012375|Nibbering|Controls Issues|chemRIXS downstream gate valve
+SDS z limit switch cable short
+IFEE vacuum IOC reboot
+1012375|Nibbering|DAQ Issues|S3DF SLURM outage
+AMI ATM flowchart weirdness
+Fine timing - use notebook
+1012375|Nibbering|Lessons learned|Analyze fine-timing data
+1012375|Nibbering|Sample Delivery Issues|Some icing - catcher underpowered
+1012375|Nibbering|Where were the biggest issues?|Laser drifts, virtual focus not sufficiently sensitive, in-line viewing mirror getting dirty, jet stability, S3DF SLURM outage, FEL downtime
+1012467|Ragsdale|Controls Issues|jungfrau panel
+1012467|Ragsdale|Downtimes,causes and fixes for future|needed to fix things between experiments over a holiday weekend so it resulted in some people doing a lot of extra work
+1012467|Ragsdale|Lessons learned|need to communicate things a lot more
+1012467|Ragsdale|Sample Delivery Issues|went really well and did in well mixing
+1012467|Ragsdale|Scripting Issues|need to document changes that are happening between experiments
+1012467|Ragsdale|Where were the biggest inneficiencies?|jungfrau panel needing to be masked to keep running
+1012471|Slaughter|DAQ Issues|continued server issues.
+1012471|Slaughter|Downtimes,causes and fixes for future|Lost the last 6 hours of the beamtime to rat activity.
+1012471|Slaughter|Sample Delivery Issues|The jet density was slightly smaller than anticipated, but we need to understand if the anticipation was justified, or if this meets expectation.
+1012581|Aquila|Controls Issues|mostly minor issues, zyla minor issues
+1012581|Aquila|DAQ Issues|small crash
+1012581|Aquila|Downtimes,causes and fixes for future|acr for tuning for seeded, fire alarm
+1012581|Aquila|Reliability|nicely reliable
+1012581|Aquila|Sample Delivery Issues|fixed target, a lot of extra work to make samples, not easy samples
+1012581|Aquila|Scripting Issues|james writing issues
+1012581|Aquila|Where were the biggest inneficiencies?|tuning
+1012581|Aquila|Where were the biggest issues?|samples, working out schedule with TXI beam and CXI beam
+1012598|Gaffney|Controls Issues|Vacuum interlock, notes from Typhos screen disappeared
+1012598|Gaffney|DAQ Issues|DAQ node failure, AMI ATM flowchart doesn'gt run with Axis in the partition
+1012598|Gaffney|Downtimes,causes and fixes for future|Laser, sample,
+1012598|Gaffney|Lessons learned|back-to-back with qRIXS not great
+1012598|Gaffney|Reliability|Laser chiller failed - now replaced. Zone 3 performance not as good than Zone 2 - not swappeble
+1012598|Gaffney|Sample Delivery Issues|issues specific to Cobpy sample, switching samples during the shift not easy
+1012598|Gaffney|Scripting Issues|mono scanning hick-up
+1012624|Bhowmick|Controls Issues|mostly linac controls that failed
+1012624|Bhowmick|DAQ Issues|nothing noteworthy
+1012624|Bhowmick|Downtimes,causes and fixes for future|samples
+1012624|Bhowmick|Sample Delivery Issues|fish tank reliably failed, maybe didn't have a crazy amount of information before going into small molecule fish tank, would probably work with fixed target
+1012624|Bhowmick|Where were the biggest issues?|noted by user we are missing certain information using the jungfrau at 15keV
+1012627|Follmer|Controls Issues|dccm software changes were made without letting people know
+1012627|Follmer|Downtimes,causes and fixes for future|reasonably smooth, some hiccups but things were actually well set up in advance
+1012627|Follmer|Lessons learned|users say they will do things when they can't necessarily do that
+1012627|Follmer|Scripting Issues|new version tfs script
+1012627|Follmer|Where were the biggest issues?|scheduling people to be here
+1012641|Rittle|Controls Issues|mostly detector related
+1012651|van Kuiken|DAQ Issues|cmp004 server crashing
+1012651|van Kuiken|Where were the biggest inneficiencies?|Tracking laser and timing drifts
+1012651|van Kuiken|Where were the biggest issues?|Timing drifts and laser spatial drifts in IP and ATM
+1012690|Bowman|Controls Issues|fuses on plc go off when slits on xlj are moved too much
+1012690|Bowman|DAQ Issues|quite a few from XRT spectrometer in partition made daq crash
+1012690|Bowman|Downtimes,causes and fixes for future|not really any long periods
+1012690|Bowman|Lessons learned|design of chip could be optimized much more for success, pulse picker problems
+1012690|Bowman|Sample Delivery Issues|needed to change chip frequently because of its geometry paired with chamber constraints--took a lot of time
+1012690|Bowman|Scripting Issues|sandra snake script was used (a few issues present), need to automate better for when we do more fixed target work
+1012690|Bowman|Where were the biggest inneficiencies?|needing accesses
+1012693|Koutmos|Downtimes,causes and fixes for future|beam was down quite a bit
+1012693|Koutmos|Lessons learned|crystal shipping
+1012693|Koutmos|Sample Delivery Issues|crystals did not survive the shipping
+1012693|Koutmos|Where were the biggest issues?|did not get diffraction that will lead to anything helpful for users
+1012695|Yano|Controls Issues|nothing major
+1012695|Yano|Downtimes,causes and fixes for future|lost an entire shift, a lot of downtime related setup for this type of experiment
+1012695|Yano|Lessons learned|collimator tube is sensitive, downtime to be great
+1012695|Yano|Sample Delivery Issues|normal tape related sample issues
+1012695|Yano|Where were the biggest inneficiencies?|tape drive
+1012695|Yano|Where were the biggest issues?|tape drive, xtcav measurement was being drama for both beams
+1013312|Khalil|DAQ Issues|AMI still bad - when we went to use ATM would take 5 minutes to get any images. Getting good background very very slow. Need to take out slow detectors to run ATM effectively
+1013312|Khalil|Downtimes,causes and fixes for future|The HPS screen upgrade schedule? Network updates with "no impact" caused 2 hr outage of pswww, s3df and other services
+1013312|Khalil|Reliability|Accelerator slow to tune up even at low photon energy. K scanning scripts not working right
+1013312|Khalil|Review specific issues posted to instrument elog|ATM burning: look at targets/ replacements? Check what the actual hardware limits are on ATM x motion.
+1013312|Khalil|Sample Delivery Issues|Two HPLC pump failures? Possible clogged plumbing. qRIXS scheduling: hard to prepare off shift
+1013312|Khalil|Where were the biggest inneficiencies?|No off shift due to qrixs for SED work. K scanning not working
+1013312|Khalil|Where were the biggest issues?|Timing stability btw x-ray and laser + ATM Burning + AMI not working well
+1013377|Khaghani|Controls Issues|dead ion pump controller (being addressed today!). Did not tweak legacy code until later on, seeing issues with AMI
+1013377|Khaghani|DAQ Issues|none - no crashes kind of (maybe once or twice). Alvium didn't stop working inn the middle of the experiment, no ioc reboots needed
+1013377|Khaghani|Downtimes,causes and fixes for future|not really, just slow-going for the MPI to move sometimes
+1013377|Khaghani|Lessons learned|need to clarify which pump to unplug for Be lens changed going forward -> maybe add PDU
+1013377|Khaghani|Reliability|DAQ was chill, Be lenses were round and beautiful
+1013377|Khaghani|Sample Delivery Issues|fabricated samples from manufacturer were fine, but thin ones weren't on reliable delivery times (from Goodfellow). Made do with ancient foil stash. Need more inventory + inventory refresh
+1013377|Khaghani|Scripting Issues|not able to take shots until beamtime, had to add timing for SPL and LPL. Needed more time o exercise dual laser mode before beamtime.
+1013377|Khaghani|Where were the biggest inneficiencies?|MPI motion too slow. Overall no massive inefficiencies
+1013377|Khaghani|Where were the biggest issues?|nothing huge
+1013424|Galtier|DAQ Issues|No issues - some PCDS upgrade has affected the yag insertion (same issue for all hutches)
+DAQ ports are dying, need to see if there are some not in use that we can switch over to
+1013424|Galtier|Downtimes,causes and fixes for future|Wring xyz stack - configuration control issue
+1013424|Galtier|Lessons learned|Needs to be 12 hours. Had so much downtime that we lost time
+1013424|Galtier|Reliability|Considering we changed our approach to alignment, we were able to shoot for long. DAQ was very reliable.
+1013424|Galtier|Review specific issues posted to instrument elog|Need maintenance: DAQ triggers, etc
+1013424|Galtier|Scripting Issues|need a script that forces out the configuration
+1013424|Galtier|Where were the biggest inneficiencies?|Could gain a lot of time for data collection if the SPL setup at start of shift went faster (similar to LPL)
+1013434|Batyuk|Controls Issues|not really
+1013434|Batyuk|DAQ Issues|good, ran both daqs
+1013434|Batyuk|Downtimes,causes and fixes for future|not many
+1013434|Batyuk|Sample Delivery Issues|no sample
+1013434|Batyuk|Where were the biggest issues?|changing how we ran because of no attenuator
+1013445|Gee|Controls Issues|comms in XRT is nightmare galore, AMI2 struggles with on the fly troubleshooting and changing, smalldata was not smalldata-ing
+1013445|Gee|DAQ Issues|jungfrau 4 crashes out--ethernet s3df call chris, update calling flow chart
+1013445|Gee|Downtimes,causes and fixes for future|beam delivery with seeded (lots of down time each day), ACR operators all need more training on seeding or give us control, SEVEN HOUR DOWNTIME before beam delivered
+1013445|Gee|Lessons learned|we weren't able to correctly predict what code we need for the beamtime
+1013445|Gee|Reliability|sample delivery setup and integration was super reliable and successful--happy positive
+1013445|Gee|Review specific issues posted to instrument elog|a lot of them, need new keyboards, random items not working
+1013445|Gee|Sample Delivery Issues|not many, only minor, good thing to note is if nitrogen can be used let me know
+1013445|Gee|Scripting Issues|needed to work on scripts on the fly
+1013445|Gee|Where were the biggest inneficiencies?|doing things for the first time with dccm, a lot of troubleshooting because things are not in top shape, goose was not goose-ing
+1013445|Gee|Where were the biggest issues?|communication lacking to xrt and ACR delivery
+1013478|Cryan|Lessons learned|Learned how to better deliver sample keeping carrier gas running to keep nozzle from clogging.
+1013478|Cryan|Review specific issues posted to instrument elog|Target positions updated. Clogged nozzle that may have been cleared by N2 flush and reverse pumping.
+1013478|Cryan|Sample Delivery Issues|Difficult, there was part of a shift lost to a clogged nozzle
+1014041|Yano|Controls Issues|FZP intensifier and cryopumps controlles not working
+1014041|Yano|DAQ Issues|S3DF issue, rix-daq bad state
+1014041|Yano|Downtimes,causes and fixes for future|user setup-late, machine tuning slow and cavity failures
+1014041|Yano|Lessons learned|Stricter deadlines - if not met, escalate
+1014041|Yano|Sample Delivery Issues|sample switching takes 1 hour
+1014041|Yano|Where were the biggest issues?|Some part arriving very late, very little time to test and install
+1018646|Rudenko|DAQ Issues|Numerous server failures, requiring DAQ reboots.
+1018646|Rudenko|Downtimes,causes and fixes for future|We saw increased laser pointing fluctuations compared to other experiments,
+1018646|Rudenko|Lessons learned|Delivery of solid sample with the DREAM gas jet is challenging
+1018646|Rudenko|Sample Delivery Issues|The sample clogged the nozzle during shift 3. We were able to recover some use during the experiment, and then changed the sample delivery on the off shift
+1018646|Rudenko|Where were the biggest inneficiencies?|We had to do a lot of spatial overlap checks (compared to other experiments) because of spatial drifts.
+We did not have timing stabilization, so we need to do a lot of manual timing corrections.
+1018646|Rudenko|Where were the biggest issues?|There was a lot of signal from background gas in the chamber. We think this comes from KB out-gassing.
+
+=== SECTION 3: SAFETY ISSUES ===
+
+experiment_id|spokesperson|topic|comment
+1008184|Dean|Safety Issues|We have excessive condensation on top of qRIXS chamber
+1008236|Yong|What was the biggest risk we took during beamtime?|High peak power laser, risking damaging the pinholes
+1008276|Cryan|What was the biggest risk we took during beamtime?|Probably running long shifts
+1008306|Cheng|What was the biggest risk we took during beamtime?|Four samples measured
+1008362|Ofori-Okai|Safety Issues|Overworking
+1008445|Cordones|What was the biggest risk we took during beamtime?|More user-led sample delivery
+1008449|Xavier|Safety Issues|Users needed a reminder on correct ladder use.
+1008449|Xavier|What was the biggest risk we took during beamtime?|Going up the ladder with a nozzle rod. Blowing up the turbos with too much gas load.
+1008454|Rocca|Safety Issues|status of compressor - add to rolling status
+1008454|Rocca|What was the biggest risk we took during beamtime?|damaging our laser system
+1008455|Ros|Safety Issues|see above
+1008458|Marangos|Safety Issues|Stopper, see above
+1008458|Marangos|What was the biggest risk we took during beamtime?|Stopper, see above
+1008469|Cao|Safety Issues|LADM extended, with smaller window to avoid hearing protection need.
+1008469|Cao|What was the biggest risk we took during beamtime?|n/a pretty standard
+1008480|Seo|Safety Issues|Difficult to use hearing protection and cryo equipment (proper training), cable mess with detector equipment. laser bridge top hit TV (need to figure out a fix)
+1008480|Seo|What was the biggest risk we took during beamtime?|swap to flow compressor mid experiment
+1008487|Orville|Safety Issues|overworking lcls staff to maximum for daq2, detectors, tapedrive month long stay, etc. Extremely unsafe and resulting in a loss of instrument team morale
+1008487|Orville|What was the biggest risk we took during beamtime?|running nights with daq2 and having to keep people up all night
+1008500|Guehr|What was the biggest risk we took during beamtime?|high average power on FZP and actually we damaged O1
+1008534|Dauskardt|Safety Issues|240V heater (maybe) needs, but was able to avoid it
+1008534|Dauskardt|What was the biggest risk we took during beamtime?|combustion rxn
+1008539|Galtier|What was the biggest risk we took during beamtime?|6 night shifts in a row is hard
+1008548|Natan|What was the biggest risk we took during beamtime?|Beamtime schedule conflicts with personal schedule so some person only slept 2 hours in one day
+1008556|Ihme|Safety Issues|sample spilled, but secondary container contained leak
+1008556|Ihme|What was the biggest risk we took during beamtime?|configuration, needed resolution concern, how the jet would behave with helium in box, number of configurations.
+1008603|Hartley|Safety Issues|Overworking
+1008603|Hartley|What was the biggest risk we took during beamtime?|Overworking
+1008628|Kushel|What was the biggest risk we took during beamtime?|No real risk
+1008643|Follmer|What was the biggest risk we took during beamtime?|large protein
+1008647|Kern|Safety Issues|Abnormally positive on this front, SED wasn't upset this time, will keep doing this
+1008652|Gopalan|Safety Issues|no, extra oversight on users
+1008942|Dehe|Safety Issues|Ezra bumped his head, will pad
+1008942|Dehe|What was the biggest risk we took during beamtime?|did a lot fun things, JF 2M running, running with less knowledge about tripper
+1008951|Driver|Safety Issues|RP issue with DG2 lens
+1008951|Driver|What was the biggest risk we took during beamtime?|Overwork from CXI and TMO
+1008968|Galtier|Safety Issues|24 hour shift + metal stairs is a bad combination
+1009017|Gate|What was the biggest risk we took during beamtime?|People needed to work late and come early the next morning
+1010804|Yano|Safety Issues|weird paperwork came through and didn't get used
+1010805|Follmer|Safety Issues|catwalk is slippery during quick transitions
+1010805|Follmer|What was the biggest risk we took during beamtime?|moving detector with hutch searched
+1011629|Sawada|Safety Issues|need to be more careful with cable placement, some of it got in the way of TC entry
+1012048|Simon|Safety Issues|We had an issue with the TXI rolling door. The TXI users accidentally interrupted the door sensor and this crashed the LSS. Interesting it did not disrupt the PPS. The team is looking into this.
+1012124|Oberthuer|What was the biggest risk we took during beamtime?|People working overtime to repair and troubleshoot
+1012159|Wolf|What equipment was used without full certification?|nothing
+1012169|Martin|Safety Issues|not beyond normal
+1012169|Martin|What was the biggest risk we took during beamtime?|as usual, exhaustion
+1012343|Poullain|Safety Issues|only conern on the insufficient height on the ladder to work on the top of sample delivery.
+1012354|van Thor|Safety Issues|it was safe
+1012354|van Thor|What was the biggest risk we took during beamtime?|constantly swapping state of chamber, ran at all states of pressure; USERS request 25nm wavelength
+1012358|Worner|What was the biggest risk we took during beamtime?|There is inherent risk dealing with the sample but our procedure was effective for mitigating all risk.
+1012467|Ragsdale|What was the biggest risk we took during beamtime?|detector stuff is risky
+1012517|Teitelbaum|Safety Concerns, risks?|too many setup components, which made space in the hutch limited.
+Emergency handle was broken which didn't allow for hutch search to happen. If this would have happened past midnight, this would have caused shift time lost. Need to investigate why this happened
+1012581|Aquila|Safety Issues|chemicals could have been more thought out, sample holders have a bit of corroded stuff on them
+1012581|Aquila|What was the biggest risk we took during beamtime?|prepping samples in hurry, not huge risks, besides new design right before and shop being slow
+1012627|Follmer|Safety Issues|not an issue but got single searcher back
+1012690|Bowman|What was the biggest risk we took during beamtime?|using fixed target with xlj when we haven't fully scoped out and worked on a setup
+1012695|Yano|Safety Issues|not safety issues really, used paperwork to do unsafe things safely
+1012695|Yano|What equipment was used without full certification?|broke transfocator interlock, need to reup it
+1012695|Yano|What was the biggest risk we took during beamtime?|everything about what was done
+1013312|Khalil|Safety Issues|too much solvents, no off shift to pump off
+1013377|Khaghani|Safety Issues|nothing new, pretty tame milk toast beamtime
+1013377|Khaghani|What equipment was used without full certification?|nope
+1013377|Khaghani|What was the biggest risk we took during beamtime?|Dimitri doing 12 hour shifts
+1013424|Galtier|Safety Issues|need to be more careful with cable placement, some of it got in the way of TC entry
+1013445|Gee|Safety Issues|nope
+1013445|Gee|What was the biggest risk we took during beamtime?|start run without seeing Jungfrau
+1013478|Cryan|Safety Issues|Hard to reach gas nozzle, working on solutions
+1018646|Rudenko|What was the biggest risk we took during beamtime?|Removing clogged sample lines could have contaminated beamline. But we took our time, and did not have any issues.
+
+=== SECTION 4: ENGINEERING CONCERNS ===
+
+experiment_id|spokesperson|topic|comment
+1008184|Dean|Engineering changes for next time|Sample delivery system
+1008184|Dean|What to do differently next time|Increase the reliability of supporting infrastructures
+1008275|Powers-Riggs|Engineering changes for next time|chamber extension needs improvement; exhaust tube under chamber needs better security and cone attachment.
+1008276|Cryan|Engineering changes for next time|Could use better cable management for load lock.  Maybe we could relocate the BK precision power supplies.
+1008339|Jahnke|Processes often repeated in this beamtime that should be automated|vening and pumping the nozzle chamber.
+setting voltages.
+finding coarse timing
+1008362|Ofori-Okai|Engineering changes for next time|everything
+1008362|Ofori-Okai|Processes often repeated in this beamtime that should be automated|beam alignment >_>
+1008362|Ofori-Okai|What to do differently next time|everything
+1008365|Chen|Processes often repeated in this beamtime that should be automated|He controllable flow meters
+1008376|Schmitt|Processes often repeated in this beamtime that should be automated|None.
+1008376|Schmitt|What to do differently next time|Don't park the pucks in the middle slots of the garage.
+1008445|Cordones|Engineering changes for next time|SVLS encoder strip has to be improved. Laser thermal drift root cause analysis
+1008449|Xavier|Engineering changes for next time|Ge aperture holders
+1008449|Xavier|What to do differently next time|Maybe test impact of heated vs chopper catcher
+1008454|Rocca|Engineering changes for next time|need to fully see user's design so we could review
+1008454|Rocca|What to do differently next time|spares. user accountability
+1008455|Ros|Engineering changes for next time|mirror system needs a rework, box bigger??
+1008458|Marangos|Engineering changes for next time|Test faster motion for solid state manipulator
+1008469|Cao|Engineering changes for next time|no, pretty standard
+1008469|Cao|What to do differently next time|grafana page
+1008480|Seo|Engineering changes for next time|optical setup support structure to be made more robust, chat with Abigail, wider breadboard,  setup a meeting (thz OIP can tied to this).
+
+Kaz mentioned the jF issue cause coming from power supply being stepped on, need to figure out a better spot. ,,,, under laser table in small rack with longer cable.
+1008487|Orville|Processes often repeated in this beamtime that should be automated|daq2 things
+1008500|Guehr|Engineering changes for next time|Oven thermal couple and feedthrough connection
+1008500|Guehr|Processes often repeated in this beamtime that should be automated|switch between oven/needle to clear yag positions (motion on magnet and SQ1)
+1008500|Guehr|What to do differently next time|maybe a shorted in-coupling mirror so pump beam can be smaller and several dielectric mirrors for each wavelength if possible.
+1008534|Dauskardt|Processes often repeated in this beamtime that should be automated|Spectrometer (borrow crystals but build from scratch)
+1008534|Dauskardt|What to do differently next time|run sample at hotter temps, which would require better detector shields
+run in vacuum chamber to clear up background
+setup single shot spectrometer, one before and one after sample, one energy spectrum per shot (a lot of work)
+1008539|Galtier|Engineering changes for next time|blast shield sandwich issue
+1008539|Galtier|Processes often repeated in this beamtime that should be automated|alignment
+1008556|Ihme|What to do differently next time|Split & Delay documentation for alignment
+1008595|Lindenberg|Engineering changes for next time|diffractometer modifications
+1008595|Lindenberg|What to do differently next time|more detector,, diffractometer modifications,
+1008603|Hartley|Engineering changes for next time|Pipe used on the catcher was pulling too hard, should change how they're connected
+1008603|Hartley|Processes often repeated in this beamtime that should be automated|not the problem -- scripts need to be updated per setup
+1008603|Hartley|What to do differently next time|We had a lot of resources, but needed time to use them and execute fully
+1008628|Kushel|Processes often repeated in this beamtime that should be automated|Knife edge scan would be nice if automated.
+1008628|Kushel|What to do differently next time|Update code for knife edge.
+1008643|Follmer|Processes often repeated in this beamtime that should be automated|drop in demand, prior pump testing with larger protein samples, explore sample delivery parameters
+1008647|Kern|What to do differently next time|have overflow space
+1008652|Gopalan|Processes often repeated in this beamtime that should be automated|automation depends on a stable systems, which we currently do not have..... so not at that point yet
+1008652|Gopalan|What to do differently next time|be more strict
+1008879|Gee|Engineering changes for next time|cone
+1008942|Dehe|Processes often repeated in this beamtime that should be automated|scripts into DAQ2 for use, took up a lot of time
+1008942|Dehe|What to do differently next time|not be on weekends would be cool
+1008951|Driver|Engineering changes for next time|cVMI drawings need to be updated, maybe new mounting?
+1008951|Driver|What to do differently next time|cVMI will stay
+1008961|Czapla|Processes often repeated in this beamtime that should be automated|timing
+1008961|Czapla|What to do differently next time|nothing
+1008968|Galtier|Engineering changes for next time|not really
+1008968|Galtier|What to do differently next time|can we make a 1-person search?
+1010805|Follmer|Engineering changes for next time|XLJ and spectrometer
+1011629|Sawada|Engineering changes for next time|yes: MPI, reposition the XTCS to -35 degrees or so
+1011629|Sawada|Processes often repeated in this beamtime that should be automated|timing
+1011629|Sawada|What to do differently next time|need to improve shielding of XTCS, need a better way to diagnose and estimate the source of noise
+1012049|Centurion|Processes often repeated in this beamtime that should be automated|happy with how gas phase is setup to run
+1012110|Lane|Engineering changes for next time|mirror mount isn't amazing
+1012159|Wolf|What to do differently next time|nothing
+1012169|Martin|Engineering changes for next time|not really
+1012169|Martin|Processes often repeated in this beamtime that should be automated|beamline alignment, spatio temporal alignment
+1012343|Poullain|Engineering changes for next time|Reduce background from XR and UV (donut mode)?
+1012343|Poullain|Processes often repeated in this beamtime that should be automated|script to ramping the HV for ion/electron spectrometer.
+1012354|van Thor|Processes often repeated in this beamtime that should be automated|autorun should be auto again
+1012358|Worner|Processes often repeated in this beamtime that should be automated|We should work with AD to develop a better delay scan implementation. There was a script that was working, but it was not fully working
+1012581|Aquila|Engineering changes for next time|started early to lighten load on engineering and get parts earlier, didn't have time we needed to do this without moving fast
+1012581|Aquila|Processes often repeated in this beamtime that should be automated|talk of dccm script but works just as well ssh to mfx and using assuming the scripting works there
+1012581|Aquila|What to do differently next time|start earlier on things related to SED so we aren't rushing
+1012690|Bowman|Engineering changes for next time|the chip for fixed target at xlj needs work and we cannot run with motor stack that doesn't allow full range of motion causes for too much downtime to get them into position!!!!!
+1012690|Bowman|Processes often repeated in this beamtime that should be automated|scripting with fixed target---hopefully offered in the future
+1012695|Yano|Engineering changes for next time|will not use prototype SEER because it is awesome
+1012695|Yano|What to do differently next time|paperwork in advance of experiment not during
+1013377|Khaghani|Engineering changes for next time|yes -> periscope overhaul
+1013377|Khaghani|Processes often repeated in this beamtime that should be automated|fine
+1013377|Khaghani|What to do differently next time|maybe
+1013424|Galtier|Engineering changes for next time|yes: MPI, reposition the XTCS to -35 degrees or so
+1013424|Galtier|Processes often repeated in this beamtime that should be automated|timing
+1013424|Galtier|What to do differently next time|need to improve shielding of XTCS, need a better way to diagnose and estimate the source of noise
+1013445|Gee|Engineering changes for next time|not enough time to work with the cone, started process early but could have used time to be able to fix it properly, better and more efficient communication with engineering, getting file for printing took long and these take forever to print, didn't buy correct fittings
+1013445|Gee|Processes often repeated in this beamtime that should be automated|more set positions so we don't have to change the "standard configuration" every time the XLJ is installed with other items
+1013445|Gee|What to do differently next time|not leave the cone until last minute. It is an essential item to spectroscopy and it was printed last minute and didn't work, pivoted and finished it ourselves 11PM night before
+
+=== SECTION 5: SCIENCE/SUCCESS RATINGS ===
+
+experiment_id|spokesperson|topic|comment
+1008184|Dean|Is the collected data expected to result in a publication|Yes
+1008184|Dean|Rate the experiment success from 1-10, 10 being the best|6.0
+1008184|Dean|Scientific goals met?|Partially met
+1008191|Bucksbaum|Is the collected data expected to result in a publication|Yes
+1008191|Bucksbaum|Rate the experiment success from 1-10, 10 being the best|8.0
+1008191|Bucksbaum|Scientific goals met?|Yes
+1008236|Yong|Is the collected data expected to result in a publication|Yes
+1008236|Yong|Rate the experiment success from 1-10, 10 being the best|7.0
+1008236|Yong|Scientific goals met?|Yes, partially
+1008275|Powers-Riggs|Is the collected data expected to result in a publication|uncertain
+1008275|Powers-Riggs|Rate the experiment success from 1-10, 10 being the best|8.0
+1008275|Powers-Riggs|Scientific goals met?|uncertain
+1008276|Cryan|Is the collected data expected to result in a publication|Yes
+1008276|Cryan|Rate the experiment success from 1-10, 10 being the best|9.0
+1008276|Cryan|Scientific goals met?|Yes, mostly
+1008306|Cheng|Is the collected data expected to result in a publication|Yes
+1008306|Cheng|Rate the experiment success from 1-10, 10 being the best|8.5
+1008306|Cheng|Scientific goals met?|Yes, but 230nm was not available, we only measured 200nm
+1008339|Jahnke|Is the collected data expected to result in a publication|possibly. They recorded some static data.
+1008339|Jahnke|Rate the experiment success from 1-10, 10 being the best|3.0
+1008362|Ofori-Okai|Is the collected data expected to result in a publication|eh maybe an instrument one
+1008362|Ofori-Okai|Rate the experiment success from 1-10, 10 being the best|6.0
+1008362|Ofori-Okai|Scientific goals met?|Rescoped scientific scope from PI - is met
+1008365|Chen|Is the collected data expected to result in a publication|yes, good set of data collected, difference in samples are on the small side, need to see what story can come from that.
+1008365|Chen|Rate the experiment success from 1-10, 10 being the best|8.0
+1008365|Chen|Scientific goals met?|Scattering only liq phase exp, science was more straight forward
+
+1st shift: Unexpected (users wanted to change solvent due to solubility concerns, approvals requested and answered quickly. )
+
+Last shift: Timing jump, timetool correction not behaving properly, manually monitoring, overall users were happy with data
+1008367|Castellano|Is the collected data expected to result in a publication|likely
+1008367|Castellano|Rate the experiment success from 1-10, 10 being the best|8.0
+1008367|Castellano|Scientific goals met?|yes
+1008369|Gaffney|Is the collected data expected to result in a publication|Maybe
+1008369|Gaffney|Rate the experiment success from 1-10, 10 being the best|4.0
+1008376|Schmitt|Is the collected data expected to result in a publication|Yes
+1008376|Schmitt|Rate the experiment success from 1-10, 10 being the best|7.0
+1008376|Schmitt|Scientific goals met?|Successful
+1008445|Cordones|Is the collected data expected to result in a publication|Yes
+1008445|Cordones|Rate the experiment success from 1-10, 10 being the best|10.0
+1008445|Cordones|Scientific goals met?|Yes
+1008449|Xavier|Is the collected data expected to result in a publication|Yes
+1008449|Xavier|Rate the experiment success from 1-10, 10 being the best|8.0
+1008449|Xavier|Scientific goals met?|No, but... the team brought more samples than would be feasible. Needed an active effort from instrument staff to keep them focused on trying to reach some of the goals instead of collecting a bit of data for 30 samples
+1008454|Rocca|Is the collected data expected to result in a publication|maybe one :D
+1008454|Rocca|Rate the experiment success from 1-10, 10 being the best|6.5
+1008454|Rocca|Scientific goals met?|partly - proposal scope not pursued during beamtime, looked at expansion around interaction spot
+1008455|Ros|Is the collected data expected to result in a publication|no, but will need to come back
+1008455|Ros|Rate the experiment success from 1-10, 10 being the best|7.0
+1008455|Ros|Scientific goals met?|not met from our perspective, met from eyes of users
+1008458|Marangos|Is the collected data expected to result in a publication|Unclear
+1008458|Marangos|Rate the experiment success from 1-10, 10 being the best|6.0
+1008458|Marangos|Scientific goals met?|Partial
+1008469|Cao|Is the collected data expected to result in a publication|Yes
+1008469|Cao|Rate the experiment success from 1-10, 10 being the best|8.0
+1008469|Cao|Scientific goals met?|good, 
+great data collected
+1008480|Seo|Is the collected data expected to result in a publication|Yes, las 1 1/2 shift they collected good data.
+1008480|Seo|Rate the experiment success from 1-10, 10 being the best|5.0
+1008480|Seo|Scientific goals met?|How did it go? Towards the end it was successful, last 1 1/2 shift collected great data.
+1008487|Orville|Is the collected data expected to result in a publication|probably can't do much with what they got
+1008487|Orville|Rate the experiment success from 1-10, 10 being the best|3.0
+1008487|Orville|Scientific goals met?|not really at all
+1008500|Guehr|Is the collected data expected to result in a publication|Can be; need more analysis
+1008500|Guehr|Rate the experiment success from 1-10, 10 being the best|7.0
+1008500|Guehr|Scientific goals met?|HBT yes, Xanthone not clear
+1008522|Bradforth|Is the collected data expected to result in a publication|B: yes, but lower impact, N: yes
+1008522|Bradforth|Rate the experiment success from 1-10, 10 being the best|B: 5, N: 8
+1008522|Bradforth|Scientific goals met?|B: no, N:yes
+1008534|Dauskardt|Is the collected data expected to result in a publication|collected data yes, but pubilcation no/maybe. But can use for future resubmissions.
+1008534|Dauskardt|Rate the experiment success from 1-10, 10 being the best|6.5
+1008534|Dauskardt|Scientific goals met?|challenging, laser tests (main concern) not combusting just removing the sample, half solution was found. 
+
+extra hot plate needs, temp related concerns
+1008539|Galtier|Is the collected data expected to result in a publication|yeah
+1008539|Galtier|Rate the experiment success from 1-10, 10 being the best|8.0
+1008539|Galtier|Scientific goals met?|potentially - TBD
+1008548|Natan|Is the collected data expected to result in a publication|Yes
+1008548|Natan|Rate the experiment success from 1-10, 10 being the best|9.5
+1008548|Natan|Scientific goals met?|Yes
+1008556|Ihme|Is the collected data expected to result in a publication|yes
+1008556|Ihme|Rate the experiment success from 1-10, 10 being the best|10.0
+1008556|Ihme|Scientific goals met?|Veyr successful, coolected all 3 data sets (ethanol, water, and bases)
+Improved resolution that was collected at SACLA
+
+Jet was great, no contamination
+
+S&D initial time consumed
+1008595|Lindenberg|Is the collected data expected to result in a publication|yes
+1008595|Lindenberg|Rate the experiment success from 1-10, 10 being the best|0.9
+1008595|Lindenberg|Scientific goals met?|yes after extra laser effort
+laser positions could couple with photon induced motion
+
+tricky sample, but users were happy
+1008603|Hartley|Is the collected data expected to result in a publication|probably
+1008603|Hartley|Rate the experiment success from 1-10, 10 being the best|oof
+5 or 6
+1008603|Hartley|Scientific goals met?|hard to say, don't know yet. Energy not good enough? Not sure what energy they absorbed. Laser absorption in water is difficult to estimate
+1008616|Zhang|Is the collected data expected to result in a publication|maybe
+1008616|Zhang|Rate the experiment success from 1-10, 10 being the best|6, lots of beam related probs
+1008616|Zhang|Scientific goals met?|maybe
+1008628|Kushel|Is the collected data expected to result in a publication|Yes
+1008628|Kushel|Rate the experiment success from 1-10, 10 being the best|8.0
+1008628|Kushel|Scientific goals met?|Yes. Non-linear signal from Au foils with attosecond XLEAP beam. Single Au nanoparticles were not as successful as the foil.
+1008643|Follmer|Is the collected data expected to result in a publication|Good data on sample, X-absorption with fixed time delay (difference in pre-edge, weak intensity), X-ray 2D map absorption and unfixed time delay (difficult, kinetic analysis difficult). 
+
+Can mold into in progress manuscript for whole story
+1008643|Follmer|Rate the experiment success from 1-10, 10 being the best|4.0
+1008643|Follmer|Scientific goals met?|Good, but a number of issues
+Larger Protein samples (P450) through HPLC, micro-bubbles that killed pump, many iterations, but still ran into many issues, myeoglobin ran (usually runs better, but still issues persisted). 
+
+SED: used a different pump at SSRL, and it worked great, larger diam jet size capillaries, but at lower pressures here at lcls did not translate. AP pumps inner volume is bigger,. Larger capillaries from 50um to 100um. After switching pump, it ran smoothly afterwards, but did give out on last shift. 1 1/2 stable, last shift was more difficult since we swapped to a pump that was leaking sample due to higher pressure, a lot of sample lost. Called the exp at that time. 
+
+Data was collected on sample and reference, but could have been better. During stable conditions, collected good data, but accelerator chemrix task came up that affected NC magnets, oscillation seen.  Timing Issue (also seen in Chen experiment), refound time zero, but jumped back). which created a domino effect, which caused staff to keep troubleshoot timing issues to find signal.
+1008647|Kern|Is the collected data expected to result in a publication|yes!
+1008647|Kern|Rate the experiment success from 1-10, 10 being the best|8.9
+1008647|Kern|Scientific goals met?|met, stretch goal is next beamtime maybe but happy
+1008652|Gopalan|Is the collected data expected to result in a publication|yes
+1008652|Gopalan|Rate the experiment success from 1-10, 10 being the best|7.0
+1008652|Gopalan|Scientific goals met?|Only 1 senior member, therefore we needed to control the group,,, they asked for very random things. experience level was low.  Power supply needed alot of prep. Even with ~4 meetings prior, still last min ask,, next time last min request will aim to be rejected, and/or align with questionnaire
+
+Laser work asked, but not delay question not full answered, last minute ask to run 2 pulse, 
+
+Exp went well, 70% goals reached.
+1008672|Picon|Rate the experiment success from 1-10, 10 being the best|7 (could be a 6 to 8)  Need a way to judge.
+1008672|Picon|Scientific goals met?|Mostly, measure 2 of 4 samples
+1008879|Gee|Rate the experiment success from 1-10, 10 being the best|found that initial drop testing worked well
+1008942|Dehe|Is the collected data expected to result in a publication|maybe after crunching data
+1008942|Dehe|Rate the experiment success from 1-10, 10 being the best|9.2
+1008942|Dehe|Scientific goals met?|can pump/probe drops
+1008951|Driver|Is the collected data expected to result in a publication|Yes
+1008951|Driver|Rate the experiment success from 1-10, 10 being the best|6.0
+1008951|Driver|Scientific goals met?|Yes, a good attempt at streaking was made, if it is possible, the data should be there
+1008953|Tiwari|Is the collected data expected to result in a publication|no/no
+1008953|Tiwari|Rate the experiment success from 1-10, 10 being the best|3/8
+1008953|Tiwari|Scientific goals met?|met but will need to come back for more/vandana was more successful this time around
+1008961|Czapla|Is the collected data expected to result in a publication|fame and fortune (yes)
+1008961|Czapla|Rate the experiment success from 1-10, 10 being the best|9.0
+1008961|Czapla|Scientific goals met?|yeah-ish
+1008968|Galtier|Is the collected data expected to result in a publication|iffy - unlikely :(
+1008968|Galtier|Rate the experiment success from 1-10, 10 being the best|7 (because of low expectations)
+1008968|Galtier|Scientific goals met?|0.6
+1009017|Gate|Rate the experiment success from 1-10, 10 being the best|3.0
+1010804|Yano|Is the collected data expected to result in a publication|yes
+1010804|Yano|Rate the experiment success from 1-10, 10 being the best|8, result of non-MFX issues
+1010804|Yano|Scientific goals met?|met, very happy, had breakthroughs, impressive, MFX pulling ahead as a hutch
+1010805|Follmer|Is the collected data expected to result in a publication|potentially a publication
+1010805|Follmer|Rate the experiment success from 1-10, 10 being the best|7.0
+1010805|Follmer|Scientific goals met?|Vaguely met goals, analysis tools not fleshed out entirely
+1011629|Sawada|Is the collected data expected to result in a publication|depending on the consistency, will be able to publish
+1011629|Sawada|Rate the experiment success from 1-10, 10 being the best|9.0
+1011629|Sawada|Scientific goals met?|not everything, but more than what we thought
+1011855|Cadranel|Did the experiment achieve its intended goals?|yes, successful commisisoning shifts, deployed von Hamos
+1012048|Simon|Is the collected data expected to result in a publication|probably
+1012048|Simon|Rate the experiment success from 1-10, 10 being the best|8.0
+1012048|Simon|Scientific goals met?|mostly
+1012049|Centurion|Is the collected data expected to result in a publication|yes
+1012049|Centurion|Rate the experiment success from 1-10, 10 being the best|7/8
+1012049|Centurion|Scientific goals met?|yes
+1012110|Lane|Is the collected data expected to result in a publication|potentially, need to work up
+1012110|Lane|Rate the experiment success from 1-10, 10 being the best|5.0
+1012110|Lane|Scientific goals met?|vaguely
+1012124|Oberthuer|Is the collected data expected to result in a publication|Yes
+1012124|Oberthuer|Rate the experiment success from 1-10, 10 being the best|9.0
+1012124|Oberthuer|Scientific goals met?|Yes, more than
+1012159|Wolf|Is the collected data expected to result in a publication|could be; could be
+1012159|Wolf|Rate the experiment success from 1-10, 10 being the best|very successful
+1012159|Wolf|Scientific goals met?|yes; yes
+1012169|Martin|Is the collected data expected to result in a publication|likely
+1012169|Martin|Rate the experiment success from 1-10, 10 being the best|7.5
+1012169|Martin|Scientific goals met?|75% yes
+1012318|Khalil|Is the collected data expected to result in a publication|yes
+1012318|Khalil|Rate the experiment success from 1-10, 10 being the best|7.0
+1012318|Khalil|Scientific goals met?|yes
+1012343|Poullain|Is the collected data expected to result in a publication|yes
+1012343|Poullain|Rate the experiment success from 1-10, 10 being the best|7.0
+1012343|Poullain|Scientific goals met?|partial
+1012354|van Thor|Is the collected data expected to result in a publication|potentially could publish, not enough time to tell with the data
+1012354|van Thor|Rate the experiment success from 1-10, 10 being the best|8, first time with 18keV pump probe and 0.7 angstrom so it was really great push on the instrument!!
+1012354|van Thor|Scientific goals met?|yes, missed only one time point
+1012358|Worner|Is the collected data expected to result in a publication|Yes
+1012358|Worner|Rate the experiment success from 1-10, 10 being the best|5.5
+1012358|Worner|Scientific goals met?|Yes, partially. We did a time-delay scan over the most important region, but we were lacking a little in statistics. We also missed longer delays, which were less important, but would help with interpretation.
+1012359|Young|Is the collected data expected to result in a publication|Yes
+1012359|Young|Rate the experiment success from 1-10, 10 being the best|7.0
+1012359|Young|Scientific goals met?|Partially
+1012372|Chen|Did the experiment achieve its intended goals?|20% of goal, laser pump-probe-probe was the goal, could not see the pump back only damaging, Material science exp
+1012372|Chen|Is the collected data expected to result in a publication|maybe as supporting material
+1012372|Chen|Rate the experiment success from 1-10, 10 being the best|6.0
+1012375|Nibbering|Is the collected data expected to result in a publication|not really
+1012375|Nibbering|Rate the experiment success from 1-10, 10 being the best|3.0
+1012467|Ragsdale|Is the collected data expected to result in a publication|unclear yet
+1012467|Ragsdale|Scientific goals met?|yes, yes
+1012471|Slaughter|Is the collected data expected to result in a publication|probably
+1012471|Slaughter|Rate the experiment success from 1-10, 10 being the best|0 - we did not do the original scope
+8 - after rescope
+Maybe a 4 on average
+1012471|Slaughter|Scientific goals met?|mostly after rescoping
+1012517|Teitelbaum|Did the experiment achieve its intended goals?|Yes, 80%,
+1012517|Teitelbaum|Is the collected data expected to result in a publication|1 paper, yes
+1012517|Teitelbaum|Rate the experiment success from 1-10, 10 being the best|80%okay: Whatw as in scope was completely,, 
+future: at xpp with similar x-rays, with similar setup, but different optics for higher resolution in single-shot
+
+20%(user side: mirror and laser, single shot)
+1012581|Aquila|Is the collected data expected to result in a publication|hopefully
+1012581|Aquila|Rate the experiment success from 1-10, 10 being the best|7.0
+1012581|Aquila|Scientific goals met?|possibly, saw signal but need to analyze to find out
+1012598|Gaffney|Is the collected data expected to result in a publication|Yes
+1012598|Gaffney|Rate the experiment success from 1-10, 10 being the best|8.0
+1012598|Gaffney|Scientific goals met?|Yes
+1012602|Gopalan|Did the experiment achieve its intended goals?|yes/no
+first 3 shifts were unsuccessful
+Last shift, users switched to last sample, but still very low signal
+They did request a last min change for cryojet and different laser wavelength
+
+Last 6 hours, after applying voltage to sample, they were able to measure samply dynamics, 
+
+This was the first thz exp at XCS, and this was accepted bc they agreed that XCS thz wasn;t going to be as strong as XPP's laser. But they changed their mind during exp.
+1012602|Gopalan|Is the collected data expected to result in a publication|They did see thz induced phase transition in sample, interesting observations. Can be used as supporting material. Thz and the bias data collected on last shifts.
+1012602|Gopalan|Rate the experiment success from 1-10, 10 being the best|3.0
+1012611|Ornelas-Skarin|Did the experiment achieve its intended goals?|Chance (POC) grad student, last experiment as student of Reiss.. 
+First time collab with POC. Met 3 months ahead,, and laser needs were simple,, ~2weeks before exp.. but not sure what led to change....
+
+Different ideas with users/staff,,, POC changed his mind last minute, even though a general game plan had been ID'd earlier,, caused requirements were high in laser side after change. Also caused last-min ops RSWCF work (new recipe & prefocusing needs). 
+
+Takahiro: Measurement intention was difficult to understand.. Did not agree with proposed measurements... Focsed on exploring NEW direction, which tend to be very difficult. which causes last minute "discoveries". 
+
+If no, would this changed their intended discoveries, maybe, but with changes it was better. 
+
+Would this have been catastrophic if no chnages, no.
+1012611|Ornelas-Skarin|Is the collected data expected to result in a publication|Yes, learned a lot but had issues which beam delivery, a good measurement
+1012611|Ornelas-Skarin|Rate the experiment success from 1-10, 10 being the best|3.0
+1012622|Mo|Did the experiment achieve its intended goals?|YES
+1012622|Mo|Is the collected data expected to result in a publication|yes
+1012622|Mo|Rate the experiment success from 1-10, 10 being the best|9.0
+1012624|Bhowmick|Is the collected data expected to result in a publication|uncertain
+1012624|Bhowmick|Scientific goals met?|somewhat
+1012627|Follmer|Is the collected data expected to result in a publication|got at least one full data set
+1012627|Follmer|Rate the experiment success from 1-10, 10 being the best|7.0
+1012627|Follmer|Scientific goals met?|kinda
+1012641|Rittle|Is the collected data expected to result in a publication|uncertain
+1012641|Rittle|Scientific goals met?|yes
+1012651|van Kuiken|Is the collected data expected to result in a publication|yes
+1012651|van Kuiken|Rate the experiment success from 1-10, 10 being the best|8.0
+1012651|van Kuiken|Scientific goals met?|yes
+1012690|Bowman|Is the collected data expected to result in a publication|data set collection so not relevant
+1012690|Bowman|Rate the experiment success from 1-10, 10 being the best|met primary goals stretch were not within reach
+1012690|Bowman|Scientific goals met?|yes
+1012693|Koutmos|Rate the experiment success from 1-10, 10 being the best|4.0
+1012695|Yano|Is the collected data expected to result in a publication|yes
+1012695|Yano|Rate the experiment success from 1-10, 10 being the best|8.0
+1012695|Yano|Scientific goals met?|yes, hoping for another data point
+1013312|Khalil|Is the collected data expected to result in a publication|yes
+1013312|Khalil|Rate the experiment success from 1-10, 10 being the best|8.5
+1013312|Khalil|Scientific goals met?|yes
+1013377|Khaghani|Is the collected data expected to result in a publication|over 9000
+1013377|Khaghani|Rate the experiment success from 1-10, 10 being the best|6.5
+1013377|Khaghani|Scientific goals met?|technical goals met, scientific goals to be determined
+1013424|Galtier|Is the collected data expected to result in a publication|depending on the consistency, will be able to publish
+1013424|Galtier|Rate the experiment success from 1-10, 10 being the best|9.0
+1013424|Galtier|Scientific goals met?|not everything, but more than what we thought
+1013434|Batyuk|Rate the experiment success from 1-10, 10 being the best|9.0
+1013434|Batyuk|Scientific goals met?|yes
+1013436|Sun|Did the experiment achieve its intended goals?|experiment went well, we began install/prep early, DT scheduled for weekend shift
+
+finished what we proposed to do (commision SND device),  good measurement, attosec delivery was successful, first direct measurement, shirt pulse measurement measure with correlation method. 
+
+Run26 further studies, high chance
+1013436|Sun|Rate the experiment success from 1-10, 10 being the best|yes
+1013445|Gee|Is the collected data expected to result in a publication|maybe
+1013445|Gee|Rate the experiment success from 1-10, 10 being the best|6-7
+1013445|Gee|Scientific goals met?|nothing science was super successful but sample delivery and hutch stuff is super successful
+1013478|Cryan|Rate the experiment success from 1-10, 10 being the best|7.0
+1014041|Yano|Is the collected data expected to result in a publication|Possible, 4 mM with SVLS
+1014041|Yano|Rate the experiment success from 1-10, 10 being the best|4.0
+1014041|Yano|Scientific goals met?|partially
+1018646|Rudenko|Is the collected data expected to result in a publication|yes
+1018646|Rudenko|Rate the experiment success from 1-10, 10 being the best|9.0
+1018646|Rudenko|Scientific goals met?|mostly
+They took the dataset they wanted to take, but the statistics might be low.
+
+=== END OF DATA EXTRACT ===
