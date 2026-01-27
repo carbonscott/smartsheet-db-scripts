@@ -1,5 +1,6 @@
 # Environment and secrets
 .env
+env.local
 *.key
 *_api_key*
 
@@ -22,6 +23,9 @@ ENV/
 # OS
 .DS_Store
 Thumbs.db
+
+# Caches
+.uv-cache/
 
 # Project-specific exclusions
 docs/

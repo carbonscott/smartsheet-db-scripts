@@ -69,15 +69,26 @@ Examples:
     parser.add_argument(
         "--db-path",
         type=Path,
-        default=Path(__file__).parent.parent / "data" / "closeout_notes.db",
-        help="Path to SQLite database (default: data/closeout_notes.db)",
+        default=None,
+        help="Path to SQLite database (default: $SMARTSHEET_DATA_DIR/closeout_notes.db)",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.db_path is None:
+        args.db_path = get_data_dir() / "closeout_notes.db"
+    return args
 
 
 def get_project_root() -> Path:
     """Get the project root directory."""
     return Path(__file__).parent.parent
+
+
+def get_data_dir() -> Path:
+    """Get the data directory from SMARTSHEET_DATA_DIR env var or project default."""
+    env_dir = os.getenv("SMARTSHEET_DATA_DIR")
+    if env_dir:
+        return Path(env_dir)
+    return get_project_root() / "data"
 
 
 def init_database(db_path: Path) -> sqlite3.Connection:
@@ -101,13 +112,13 @@ def init_database(db_path: Path) -> sqlite3.Connection:
 
 
 def get_smartsheet_client() -> smartsheet.Smartsheet:
-    """Initialize Smartsheet client with API key from .env."""
+    """Initialize Smartsheet client with API key from environment or .env file."""
     env_path = get_project_root() / ".env"
     load_dotenv(env_path)
 
     api_key = os.getenv("SMARTSHEET_API_KEY")
     if not api_key:
-        raise ValueError("SMARTSHEET_API_KEY not found in .env file")
+        raise ValueError("SMARTSHEET_API_KEY not set (check env.sh or .env file)")
 
     client = smartsheet.Smartsheet(api_key)
     client.errors_as_exceptions(True)
@@ -439,7 +450,7 @@ def main():
     client = get_smartsheet_client()
 
     # Determine which sheets to sync
-    attachments_dir = get_project_root() / "data" / "attachments"
+    attachments_dir = get_data_dir() / "attachments"
     started_at = datetime.now()
     sheets_synced = 0
     sheets_skipped = 0

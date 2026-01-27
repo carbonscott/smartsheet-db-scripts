@@ -5,7 +5,7 @@
 # Generated: 2026-01-12
 #
 # Usage:
-#   source .env && bash scripts/pull_all.sh
+#   source env.sh && bash scripts/pull_all.sh
 #
 # The script uses sheet IDs directly to avoid issues with inconsistent
 # sheet naming patterns across different instruments.
@@ -15,7 +15,14 @@ set -e
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 
+# Source env.sh if SMARTSHEET_DATA_DIR is not already set
+if [[ -z "$SMARTSHEET_DATA_DIR" ]]; then
+    source "$PROJECT_DIR/env.sh"
+fi
+
 cd "$PROJECT_DIR"
+
+DB_PATH="$SMARTSHEET_DATA_DIR/closeout_notes.db"
 
 echo "============================================================"
 echo "Pulling all closeout data from Smartsheet"
@@ -449,7 +456,7 @@ for SHEET_ID in "${SHEET_IDS[@]}"; do
     COUNT=$((COUNT + 1))
     echo "[$COUNT/$TOTAL] Processing sheet $SHEET_ID..."
 
-    if uv run scripts/pull.py --sheet-id "$SHEET_ID"; then
+    if uv run scripts/pull.py --sheet-id "$SHEET_ID" --db-path "$DB_PATH"; then
         SUCCESS=$((SUCCESS + 1))
     else
         FAILED=$((FAILED + 1))
@@ -467,7 +474,7 @@ echo "  Total:   $TOTAL"
 echo "  Success: $SUCCESS"
 echo "  Failed:  $FAILED"
 echo ""
-echo "Database: data/closeout_notes.db"
+echo "Database: $DB_PATH"
 echo ""
 echo "Summary:"
-sqlite3 data/closeout_notes.db "SELECT instrument, COUNT(*) as sheets FROM sheets GROUP BY instrument ORDER BY sheets DESC"
+sqlite3 "$DB_PATH" "SELECT instrument, COUNT(*) as sheets FROM sheets GROUP BY instrument ORDER BY sheets DESC"
