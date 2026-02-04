@@ -2,6 +2,9 @@
 # Environment configuration for smartsheet-db-scripts.
 # Sources env.local for deployment-specific overrides.
 
+# Add shared uv to PATH (needed for users without personal uv)
+export PATH="/sdf/group/lcls/ds/dm/apps/dev/bin:$PATH"
+
 export SMARTSHEET_APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export SMARTSHEET_DATA_DIR="${SMARTSHEET_DATA_DIR:-$SMARTSHEET_APP_DIR/data}"
 export UV_CACHE_DIR="${UV_CACHE_DIR:-$SMARTSHEET_APP_DIR/.uv-cache}"
