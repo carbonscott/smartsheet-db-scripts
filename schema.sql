@@ -19,8 +19,8 @@ CREATE TABLE IF NOT EXISTS sheets (
     sheet_name      TEXT NOT NULL,
     experiment_id   TEXT,                   -- Extracted from sheet name (e.g., "1008275")
     spokesperson    TEXT,                   -- Extracted from sheet name
-    instrument      TEXT DEFAULT 'XCS',
-    run             TEXT DEFAULT '24',
+    instrument      TEXT,
+    run             TEXT,
     permalink       TEXT,
     owner           TEXT,
     row_count       INTEGER,
