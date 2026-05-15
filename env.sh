@@ -5,9 +5,12 @@
 # Add shared uv to PATH (needed for users without personal uv)
 export PATH="/sdf/group/lcls/ds/dm/apps/dev/bin:$PATH"
 
+# Use shared Python installs (not per-user ~/.local/share/uv/python)
+export UV_PYTHON_INSTALL_DIR="/sdf/group/lcls/ds/dm/apps/dev/python"
+
 export SMARTSHEET_APP_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 export SMARTSHEET_DATA_DIR="${SMARTSHEET_DATA_DIR:-$SMARTSHEET_APP_DIR/data}"
-export UV_CACHE_DIR="${UV_CACHE_DIR:-$SMARTSHEET_APP_DIR/.uv-cache}"
+export UV_CACHE_DIR="${UV_CACHE_DIR:-/tmp/uv-cache-$USER}"
 
 # Source env.local for deployment-specific overrides
 if [[ -f "$SMARTSHEET_APP_DIR/env.local" ]]; then

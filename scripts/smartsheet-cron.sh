@@ -6,6 +6,7 @@
 #   0 3 * * * /sdf/group/lcls/ds/dm/apps/dev/tools/smartsheet/scripts/smartsheet-cron.sh
 
 set -euo pipefail
+umask 027
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
